@@ -1,5 +1,5 @@
 /* The Quiet Captain — magazine stylesheet (WeasyPrint)
-   Cream paper, ink type, Manchester City sky blue accent. DM Serif Display for headlines, Spectral for text, IBM Plex Mono for numbers. */
+   Pale sky-blue paper, City navy type, Manchester City sky blue accent. DM Serif Display for headlines, Spectral for text, IBM Plex Mono for numbers. */
 
 @font-face { font-family: "DM Serif Display"; src: url("fonts/DMSerifDisplay-Regular.ttf"); }
 @font-face { font-family: "DM Serif Display"; font-style: italic; src: url("fonts/DMSerifDisplay-Italic.ttf"); }
@@ -12,7 +12,7 @@
 @font-face { font-family: "Plex Mono"; font-weight: 500; src: url("fonts/IBMPlexMono-Medium.ttf"); }
 @font-face { font-family: "Plex Mono"; font-weight: 600; src: url("fonts/IBMPlexMono-SemiBold.ttf"); }
 
-:root { --paper: #F5EFE3; --ink: #1F2230; --accent: #6CABDD; --accent-ink: #2F7FBF; --sky: #6CABDD; --muted: #8C8677; --rule: #DCD3C1; --card: #EDE5D4; }
+:root { --paper: #EAF3FA; --ink: #1C2C5B; --accent: #6CABDD; --accent-ink: #2F7FBF; --sky: #6CABDD; --muted: #6E7F96; --rule: #CFE0EE; --card: #DAE9F5; }
 
 @page {
   size: A4; margin: 21mm 17mm 19mm 17mm; background: var(--paper);
@@ -34,7 +34,7 @@ b, strong { font-weight: 600; }
 
 /* ---------- cover ---------- */
 .cover { page: cover; height: 297mm; position: relative; overflow: hidden; background: var(--paper); }
-.cover .eight { position: absolute; right: -18mm; bottom: -52mm; font: 560pt/1 "DM Serif Display"; color: #EADFCB; }
+.cover .eight { position: absolute; right: -18mm; bottom: -52mm; font: 560pt/1 "DM Serif Display"; color: #D3E6F4; }
 .cover .band { position: absolute; left: 0; top: 0; width: 210mm; height: 9mm; background: var(--ink); }
 .cover .masthead { position: absolute; left: 17mm; top: 20mm; font: 500 8.5pt "Plex Mono"; letter-spacing: 0.22em; color: var(--accent-ink); }
 .cover h1 { position: absolute; left: 15mm; top: 30mm; width: 170mm; margin: 0; font: 74pt/0.92 "DM Serif Display"; letter-spacing: -0.01em; }

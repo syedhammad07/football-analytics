@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-29T15:44:42.330307</dc:date>
+    <dc:date>2026-11-29T15:45:28.507139</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -26,7 +26,7 @@ L 642.788062 353.0691
 L 642.788062 0 
 L 0 0 
 z
-" style="fill: #f5efe3"/>
+" style="fill: #eaf3fa"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
@@ -35,47 +35,47 @@ L 609.12 291.1685
 L 609.12 86.0405 
 L 95.76 86.0405 
 z
-" style="fill: #f5efe3"/>
+" style="fill: #eaf3fa"/>
    </g>
    <g id="line2d_1">
     <path d="M 95.76 281.8445 
 L 153.158742 281.8445 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 95.76 255.2045 
 L 160.333585 255.2045 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 95.76 228.5645 
 L 167.508428 228.5645 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 95.76 201.9245 
 L 275.131069 201.9245 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 95.76 175.2845 
 L 332.529811 175.2845 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 95.76 148.6445 
 L 346.879497 148.6445 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 95.76 122.0045 
 L 389.928553 122.0045 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #6cabdd; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #6cabdd; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <path d="M 95.76 95.3645 
 L 476.026667 95.3645 
-" clip-path="url(#p8efa92d303)" style="fill: none; stroke: #c9c1ae; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#p73ec3eb51e)" style="fill: none; stroke: #b7cbdd; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2">
@@ -83,7 +83,7 @@ L 476.026667 95.3645
      <g id="line2d_9"/>
      <g id="text_1">
       <!-- Jack Grealish -->
-      <g style="fill: #1f2230" transform="translate(33.306875 287.1395) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(33.306875 287.1395) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-12" d="M 346 -1114 
 Q 224 -1114 150 -1056 
@@ -415,7 +415,7 @@ z
      <g id="line2d_10"/>
      <g id="text_2">
       <!-- Rodri -->
-      <g style="fill: #1f2230" transform="translate(67.51 260.4995) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(67.51 260.4995) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-1a" d="M 416 0 
 L 416 102 
@@ -527,7 +527,7 @@ z
      <g id="line2d_11"/>
      <g id="text_3">
       <!-- Fernandinho -->
-      <g style="fill: #1f2230" transform="translate(35.36625 233.8595) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(35.36625 233.8595) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-e" d="M 416 0 
 L 416 102 
@@ -604,7 +604,7 @@ z
      <g id="line2d_12"/>
      <g id="text_4">
       <!-- David Silva -->
-      <g style="fill: #1f2230" transform="translate(42.52875 207.2195) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(42.52875 207.2195) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-c" d="M 416 0 
 L 416 102 
@@ -714,7 +714,7 @@ z
      <g id="line2d_13"/>
      <g id="text_5">
       <!-- Bernardo Silva -->
-      <g style="fill: #1f2230" transform="translate(27.577187 180.5795) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(27.577187 180.5795) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-a" d="M 416 0 
 L 416 102 
@@ -775,7 +775,7 @@ z
      <g id="line2d_14"/>
      <g id="text_6">
       <!-- Phil Foden -->
-      <g style="fill: #1f2230" transform="translate(43.9975 153.9395) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(43.9975 153.9395) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-18" d="M 416 0 
 L 416 102 
@@ -1001,7 +1001,7 @@ z
      <g id="line2d_16"/>
      <g id="text_8">
       <!-- Kevin De Bruyne -->
-      <g style="fill: #1f2230" transform="translate(17.467812 100.6595) scale(0.1 -0.1)">
+      <g style="fill: #1c2c5b" transform="translate(17.467812 100.6595) scale(0.1 -0.1)">
        <defs>
         <path id="Spectral-Regular-13" d="M 416 0 
 L 416 102 
@@ -1080,7 +1080,7 @@ z
    </g>
    <g id="PathCollection_1">
     <defs>
-     <path id="md52c05d7b3" d="M 0 3.872983 
+     <path id="m7e857ecae8" d="M 0 3.872983 
 C 1.027127 3.872983 2.012324 3.464901 2.738613 2.738613 
 C 3.464901 2.012324 3.872983 1.027127 3.872983 0 
 C 3.872983 -1.027127 3.464901 -2.012324 2.738613 -2.738613 
@@ -1090,40 +1090,40 @@ C -3.464901 -2.012324 -3.872983 -1.027127 -3.872983 0
 C -3.872983 1.027127 -3.464901 2.012324 -2.738613 2.738613 
 C -2.012324 3.464901 -1.027127 3.872983 0 3.872983 
 z
-" style="stroke: #1f2230"/>
+" style="stroke: #1c2c5b"/>
     </defs>
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="153.158742" y="281.8445" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="153.158742" y="281.8445" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_2">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="160.333585" y="255.2045" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="160.333585" y="255.2045" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_3">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="167.508428" y="228.5645" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="167.508428" y="228.5645" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_4">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="275.131069" y="201.9245" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="275.131069" y="201.9245" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_5">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="332.529811" y="175.2845" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="332.529811" y="175.2845" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_6">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="346.879497" y="148.6445" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="346.879497" y="148.6445" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="PathCollection_7">
     <defs>
-     <path id="m78185d41e0" d="M 0 5.244044 
+     <path id="mdaa48dab59" d="M 0 5.244044 
 C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
 C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
 C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
@@ -1135,23 +1135,23 @@ C -2.7247 4.691499 -1.390737 5.244044 0 5.244044
 z
 " style="stroke: #6cabdd"/>
     </defs>
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#m78185d41e0" x="389.928553" y="122.0045" style="fill: #6cabdd; stroke: #6cabdd"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#mdaa48dab59" x="389.928553" y="122.0045" style="fill: #6cabdd; stroke: #6cabdd"/>
     </g>
    </g>
    <g id="PathCollection_8">
-    <g clip-path="url(#p8efa92d303)">
-     <use xlink:href="#md52c05d7b3" x="476.026667" y="95.3645" style="fill: #1f2230; stroke: #1f2230"/>
+    <g clip-path="url(#p73ec3eb51e)">
+     <use xlink:href="#m7e857ecae8" x="476.026667" y="95.3645" style="fill: #1c2c5b; stroke: #1c2c5b"/>
     </g>
    </g>
    <g id="patch_3">
     <path d="M 95.76 291.1685 
 L 95.76 86.0405 
-" style="fill: none; stroke: #1f2230; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #1c2c5b; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_9">
     <!-- 8 -->
-    <g style="fill: #1f2230" transform="translate(161.768553 285.2195) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(161.768553 285.2195) scale(0.09 -0.09)">
      <defs>
       <path id="IBMPlexMono-Regular-42" d="M 1920 -77 
 Q 1530 -77 1235 22 
@@ -1208,7 +1208,7 @@ z
    </g>
    <g id="text_10">
     <!-- in 3,980 min -->
-    <g style="fill: #8c8677" transform="translate(183.293082 284.6945) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(183.293082 284.6945) scale(0.076 -0.076)">
      <defs>
       <path id="IBMPlexMono-Regular-c" d="M 2125 4032 
 Q 1901 4032 1811 4125 
@@ -1455,13 +1455,13 @@ z
    </g>
    <g id="text_11">
     <!-- 9 -->
-    <g style="fill: #1f2230" transform="translate(168.943396 258.5795) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(168.943396 258.5795) scale(0.09 -0.09)">
      <use xlink:href="#IBMPlexMono-Regular-43"/>
     </g>
    </g>
    <g id="text_12">
     <!-- in 5,807 min -->
-    <g style="fill: #8c8677" transform="translate(190.467925 258.0545) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(190.467925 258.0545) scale(0.076 -0.076)">
      <defs>
       <path id="IBMPlexMono-Regular-3f" d="M 3206 4000 
 L 1210 4000 
@@ -1528,7 +1528,7 @@ z
    </g>
    <g id="text_13">
     <!-- 10 -->
-    <g style="fill: #1f2230" transform="translate(176.118239 231.9395) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(176.118239 231.9395) scale(0.09 -0.09)">
      <defs>
       <path id="IBMPlexMono-Regular-3b" d="M 544 0 
 L 544 467 
@@ -1552,7 +1552,7 @@ z
    </g>
    <g id="text_14">
     <!-- in 12,561 min -->
-    <g style="fill: #8c8677" transform="translate(197.642767 231.4145) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(197.642767 231.4145) scale(0.076 -0.076)">
      <defs>
       <path id="IBMPlexMono-Regular-3c" d="M 3437 0 
 L 454 0 
@@ -1640,14 +1640,14 @@ z
    </g>
    <g id="text_15">
     <!-- 25 -->
-    <g style="fill: #1f2230" transform="translate(283.740881 205.2995) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(283.740881 205.2995) scale(0.09 -0.09)">
      <use xlink:href="#IBMPlexMono-Regular-3c"/>
      <use xlink:href="#IBMPlexMono-Regular-3f" transform="translate(60 0)"/>
     </g>
    </g>
    <g id="text_16">
     <!-- in 9,442 min -->
-    <g style="fill: #8c8677" transform="translate(305.265409 204.7745) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(305.265409 204.7745) scale(0.076 -0.076)">
      <defs>
       <path id="IBMPlexMono-Regular-3e" d="M 2419 0 
 L 2419 877 
@@ -1686,14 +1686,14 @@ z
    </g>
    <g id="text_17">
     <!-- 33 -->
-    <g style="fill: #1f2230" transform="translate(341.139623 178.6595) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(341.139623 178.6595) scale(0.09 -0.09)">
      <use xlink:href="#IBMPlexMono-Regular-3d"/>
      <use xlink:href="#IBMPlexMono-Regular-3d" transform="translate(60 0)"/>
     </g>
    </g>
    <g id="text_18">
     <!-- in 13,535 min -->
-    <g style="fill: #8c8677" transform="translate(362.664151 178.1345) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(362.664151 178.1345) scale(0.076 -0.076)">
      <use xlink:href="#IBMPlexMono-Regular-c"/>
      <use xlink:href="#IBMPlexMono-Regular-11" transform="translate(60 0)"/>
      <use xlink:href="#IBMPlexMono-Regular-405" transform="translate(120 0)"/>
@@ -1711,14 +1711,14 @@ z
    </g>
    <g id="text_19">
     <!-- 35 -->
-    <g style="fill: #1f2230" transform="translate(355.489308 152.0195) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(355.489308 152.0195) scale(0.09 -0.09)">
      <use xlink:href="#IBMPlexMono-Regular-3d"/>
      <use xlink:href="#IBMPlexMono-Regular-3f" transform="translate(60 0)"/>
     </g>
    </g>
    <g id="text_20">
     <!-- in 6,855 min -->
-    <g style="fill: #8c8677" transform="translate(377.013836 151.4945) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(377.013836 151.4945) scale(0.076 -0.076)">
      <use xlink:href="#IBMPlexMono-Regular-c"/>
      <use xlink:href="#IBMPlexMono-Regular-11" transform="translate(60 0)"/>
      <use xlink:href="#IBMPlexMono-Regular-405" transform="translate(120 0)"/>
@@ -1742,7 +1742,7 @@ z
    </g>
    <g id="text_22">
     <!-- in 12,614 min -->
-    <g style="fill: #8c8677" transform="translate(420.062893 124.8545) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(420.062893 124.8545) scale(0.076 -0.076)">
      <use xlink:href="#IBMPlexMono-Regular-c"/>
      <use xlink:href="#IBMPlexMono-Regular-11" transform="translate(60 0)"/>
      <use xlink:href="#IBMPlexMono-Regular-405" transform="translate(120 0)"/>
@@ -1760,14 +1760,14 @@ z
    </g>
    <g id="text_23">
     <!-- 53 -->
-    <g style="fill: #1f2230" transform="translate(484.636478 98.7395) scale(0.09 -0.09)">
+    <g style="fill: #1c2c5b" transform="translate(484.636478 98.7395) scale(0.09 -0.09)">
      <use xlink:href="#IBMPlexMono-Regular-3f"/>
      <use xlink:href="#IBMPlexMono-Regular-3d" transform="translate(60 0)"/>
     </g>
    </g>
    <g id="text_24">
     <!-- in 16,340 min -->
-    <g style="fill: #8c8677" transform="translate(506.161006 98.2145) scale(0.076 -0.076)">
+    <g style="fill: #6e7f96" transform="translate(506.161006 98.2145) scale(0.076 -0.076)">
      <use xlink:href="#IBMPlexMono-Regular-c"/>
      <use xlink:href="#IBMPlexMono-Regular-11" transform="translate(60 0)"/>
      <use xlink:href="#IBMPlexMono-Regular-405" transform="translate(120 0)"/>
@@ -1942,7 +1942,7 @@ z
   </g>
   <g id="text_26">
    <!-- Only De Bruyne scored more from City's midfield -->
-   <g style="fill: #1f2230" transform="translate(12.96 47.7075) scale(0.19 -0.19)">
+   <g style="fill: #1c2c5b" transform="translate(12.96 47.7075) scale(0.19 -0.19)">
     <defs>
      <path id="DMSerifDisplay-Regular-3a" d="M 2144 -115 
 Q 1754 -115 1392 25 
@@ -2679,7 +2679,7 @@ z
   </g>
   <g id="text_27">
    <!-- Non-penalty Premier League goals for Manchester City, 2016/17 to 2022/23; players listed as midfielders, 3,000+ minutes  ·  Data: Premier League official stats (Opta), premierleague.com -->
-   <g style="fill: #8c8677" transform="translate(12.96 336.3125) scale(0.082 -0.082)">
+   <g style="fill: #6e7f96" transform="translate(12.96 336.3125) scale(0.082 -0.082)">
     <defs>
      <path id="Spectral-Italic-16" d="M 64 0 
 L 83 102 
@@ -4117,7 +4117,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p8efa92d303">
+  <clipPath id="p73ec3eb51e">
    <rect x="95.76" y="86.0405" width="513.36" height="205.128"/>
   </clipPath>
  </defs>

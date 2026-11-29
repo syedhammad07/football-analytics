@@ -62,7 +62,7 @@ Ilkay-Gundogan-Man-City/
 │   └── charts.py           ← the seven magazine charts (SVG)
 ├── magazine/
 │   ├── issue.html          ← the issue: cover, opening, eight seasons, closing, sources
-│   ├── magazine.css        ← cream paper, DM Serif Display, Spectral and IBM Plex Mono (fonts/ — SIL Open Font License)
+│   ├── magazine.css        ← pale sky-blue paper, DM Serif Display, Spectral and IBM Plex Mono (fonts/ — SIL Open Font License)
 │   └── build.py            ← HTML → PDF with WeasyPrint
 ├── data/                   ← Opta season stats and PFA Team of the Year
 └── output/

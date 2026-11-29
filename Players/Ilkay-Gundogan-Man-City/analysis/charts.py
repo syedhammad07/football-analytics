@@ -24,8 +24,8 @@ for f in (HERE.parent / "magazine" / "fonts").glob("*.ttf"):
     font_manager.fontManager.addfont(str(f))
 SERIF, TITLE, MONO = "Spectral", "DM Serif Display", "IBM Plex Mono"
 
-# Manchester City sky blue for shapes, a deeper sky blue where small text needs contrast on cream
-PAPER, INK, ACCENT, ACCENT_INK, MUTED, RULE, FAINT = "#F5EFE3", "#1F2230", "#6CABDD", "#2F7FBF", "#8C8677", "#DCD3C1", "#C9C1AE"
+# Manchester City sky blue for shapes, a deeper sky blue where small text needs contrast on the pale blue page
+PAPER, INK, ACCENT, ACCENT_INK, MUTED, RULE, FAINT = "#EAF3FA", "#1C2C5B", "#6CABDD", "#2F7FBF", "#6E7F96", "#CFE0EE", "#B7CBDD"
 plt.rcParams.update({
     "font.family": SERIF, "font.size": 10.5, "text.color": INK, "axes.labelcolor": INK, "axes.edgecolor": INK,
     "xtick.color": INK, "ytick.color": INK, "axes.facecolor": PAPER, "figure.facecolor": PAPER, "savefig.facecolor": PAPER,
