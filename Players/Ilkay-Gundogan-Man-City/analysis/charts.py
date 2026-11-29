@@ -24,7 +24,8 @@ for f in (HERE.parent / "magazine" / "fonts").glob("*.ttf"):
     font_manager.fontManager.addfont(str(f))
 SERIF, TITLE, MONO = "Spectral", "DM Serif Display", "IBM Plex Mono"
 
-PAPER, INK, ACCENT, SKY, MUTED, RULE, FAINT = "#F5EFE3", "#1F2230", "#C8553D", "#6CABDD", "#8C8677", "#DCD3C1", "#C9C1AE"
+# Manchester City sky blue for shapes, a deeper sky blue where small text needs contrast on cream
+PAPER, INK, ACCENT, ACCENT_INK, MUTED, RULE, FAINT = "#F5EFE3", "#1F2230", "#6CABDD", "#2F7FBF", "#8C8677", "#DCD3C1", "#C9C1AE"
 plt.rcParams.update({
     "font.family": SERIF, "font.size": 10.5, "text.color": INK, "axes.labelcolor": INK, "axes.edgecolor": INK,
     "xtick.color": INK, "ytick.color": INK, "axes.facecolor": PAPER, "figure.facecolor": PAPER, "savefig.facecolor": PAPER,
@@ -37,7 +38,7 @@ SRC = "Data: Premier League official stats (Opta), premierleague.com"
 def head(fig, kicker, title, note=None):
     """Magazine chart header: small mono kicker, serif title, and a source line under the chart."""
     h = fig.get_figheight()
-    fig.text(0.0, 1.0 + 0.45 / h, kicker.upper(), family=MONO, fontsize=8.5, color=ACCENT, weight="medium", transform=fig.transFigure)
+    fig.text(0.0, 1.0 + 0.45 / h, kicker.upper(), family=MONO, fontsize=8.5, color=ACCENT_INK, weight="medium", transform=fig.transFigure)
     fig.text(0.0, 1.0, title, family=TITLE, fontsize=19, color=INK, transform=fig.transFigure, va="bottom")
     fig.text(0.0, -0.22 / h, (note + "  ·  " if note else "") + SRC, family=SERIF, style="italic", fontsize=8.2, color=MUTED, transform=fig.transFigure)
 
@@ -67,7 +68,7 @@ def ribbon():
         tro = S[LABEL[s]]["trophies"]
         if tro:
             ax.text(x, m + 330, "·".join({"League": "PL", "League Cup": "LC", "FA Cup": "FA", "Champions League": "UCL"}[t] for t in tro),
-                    ha="center", family=MONO, fontsize=7.4, color=ACCENT if "League" in tro else MUTED, weight="semibold")
+                    ha="center", family=MONO, fontsize=7.4, color=ACCENT_INK if "League" in tro else MUTED, weight="semibold")
     ax.text(pos[2022] + 1, 650, "Barcelona", ha="center", rotation=90, style="italic", color=MUTED, fontsize=9.5)
     ax.axhline(0, color=INK, lw=0.8)
     ax.set_xlim(-0.6, max(xs) + 0.6); ax.set_ylim(-1400, 3100)
@@ -75,7 +76,7 @@ def ribbon():
     ax.set_xticks([]); ax.spines["left"].set_bounds(0, 3000); ax.spines["bottom"].set_visible(False)
     ax.grid(axis="y", color=RULE, lw=0.6, zorder=0)
     head(fig, "Eight seasons, eight roles", "Every season a different job",
-         "Premier League minutes, goals (g) and assists (a). Above: trophies won (PL = league). Terracotta = his scoring peak")
+         "Premier League minutes, goals (g) and assists (a). Above: trophies won (PL = league). Sky blue = his scoring peak")
     save(fig, "01_career_ribbon")
 
 
@@ -89,13 +90,13 @@ def fingerprint():
         for j, c in enumerate(cols):
             v = fp[r][c]
             ax.scatter(j, i, s=30 + 9.5 * v, color=ACCENT if v >= 90 else (INK if v >= 60 else FAINT), zorder=2, edgecolors="none")
-            ax.text(j, i, f"{v:.0f}", ha="center", va="center", family=MONO, fontsize=7.8, color=PAPER if v >= 60 else INK, zorder=3)
+            ax.text(j, i, f"{v:.0f}", ha="center", va="center", family=MONO, fontsize=7.8, color=INK if v >= 90 else (PAPER if v >= 60 else INK), zorder=3)
     ax.set_yticks(range(len(rows))); ax.set_yticklabels([f"{r}  {S[r]['role'].lower()}" for r in rows], fontsize=9.6)
     ax.set_xticks(range(len(cols))); ax.set_xticklabels([METRICS[c].replace(" the ", "\nthe ").replace(" + ", " +\n") for c in cols], fontsize=9.2)
     ax.xaxis.tick_top(); ax.invert_yaxis(); ax.set_xlim(-0.5, len(cols) - 0.5); ax.set_ylim(len(rows) - 0.5, -0.6)
     for sp in ax.spines.values(): sp.set_visible(False)
     head(fig, "The shape-shifter", "Same player, different job every year",
-         f"Percentile among Premier League midfielders with {REGULAR:,}+ minutes that season (100 = best), per 90. Terracotta = top 10%")
+         f"Percentile among Premier League midfielders with {REGULAR:,}+ minutes that season (100 = best), per 90. Sky blue = top 10%")
     save(fig, "02_role_fingerprint")
 
 
@@ -110,12 +111,12 @@ def stand_in_six():
         a, b = g[k], f[k]; top = max(a, b) * 1.15
         ax.plot([0, 1], [i, i], color=RULE, lw=6, solid_capstyle="round", zorder=1)
         ax.scatter(b / top, i, s=90, color=MUTED, zorder=3); ax.scatter(a / top, i, s=110, color=ACCENT, zorder=4)
-        lo, hi = sorted([(a / top, fmt.format(a), ACCENT), (b / top, fmt.format(b), MUTED)])
+        lo, hi = sorted([(a / top, fmt.format(a), ACCENT_INK), (b / top, fmt.format(b), MUTED)])
         ax.text(lo[0] - 0.025, i, lo[1], ha="right", va="center", family=MONO, fontsize=8.6, color=lo[2])
         ax.text(hi[0] + 0.025, i, hi[1], ha="left", va="center", family=MONO, fontsize=8.6, color=hi[2])
     ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[1] for r in rows], fontsize=9.8); ax.invert_yaxis()
     ax.set_xlim(0, 1.12); ax.set_xticks([]); ax.spines["left"].set_visible(False); ax.spines["bottom"].set_visible(False)
-    ax.text(1.12, -0.95, "● Gündoğan", ha="right", color=ACCENT, fontsize=9.5, family=SERIF)
+    ax.text(1.12, -0.95, "● Gündoğan", ha="right", color=ACCENT_INK, fontsize=9.5, family=SERIF)
     ax.text(0.86, -0.95, "● Fernandinho", ha="right", color=MUTED, fontsize=9.5, family=SERIF)
     head(fig, "2018/19 · the stand-in six", "A passer in the holding role, and he held it",
          "Per 90 minutes, 2018/19 Premier League. Each row scaled to the higher of the two")
@@ -137,7 +138,7 @@ def beeswarm():
         ax.scatter(v, y, s=150 if me_ else 46, color=ACCENT if me_ else (INK if n == "Phil Foden" else FAINT), zorder=3 if me_ else 2, edgecolors="none")
     top = R.iloc[-1]; fo = R[R.name == "Phil Foden"].iloc[0]
     ax.annotate(f"Gündoğan  {top.npg90:.2f}\n{int(top.npg)} non-penalty goals", (top.npg90, ys[-1]), xytext=(-8, 34), textcoords="offset points",
-                ha="right", family=SERIF, fontsize=10, color=ACCENT, arrowprops=dict(arrowstyle="-", color=ACCENT, lw=0.8))
+                ha="right", family=SERIF, fontsize=10, color=ACCENT_INK, arrowprops=dict(arrowstyle="-", color=ACCENT_INK, lw=0.8))
     i_fo = list(names).index("Phil Foden")
     ax.annotate(f"Foden  {fo.npg90:.2f}", (fo.npg90, ys[i_fo]), xytext=(-6, -30), textcoords="offset points", ha="right", fontsize=9.2, color=INK,
                 arrowprops=dict(arrowstyle="-", color=INK, lw=0.6))
@@ -160,7 +161,7 @@ def cumulative():
     ax.plot(xs, x, color=MUTED, lw=1.6, ls=(0, (3, 2)), marker="o", ms=4, label="Expected goals (xG)")
     ax.plot(xs, g, color=ACCENT, lw=2.4, marker="o", ms=5.5, label="Goals")
     for i, (a, b) in enumerate(zip(g, x)):
-        ax.text(i, a + 1.6, f"{int(a)}", ha="center", family=MONO, fontsize=8.4, color=ACCENT)
+        ax.text(i, a + 1.6, f"{int(a)}", ha="center", family=MONO, fontsize=8.4, color=ACCENT_INK)
     ax.text(xs[-1] + 0.15, x[-1] - 1.4, f"{x[-1]:.1f} xG", family=MONO, fontsize=8.4, color=MUTED, va="top")
     ax.set_xticks(xs); ax.set_xticklabels([LABEL[s] for s in SEASONS], family=MONO, fontsize=8.4)
     ax.set_ylabel("Premier League goals, running total", fontsize=9.4); ax.grid(axis="y", color=RULE, lw=0.6)
@@ -179,11 +180,11 @@ def city_goals():
         me_ = r.name == ILKAY
         ax.plot([0, r.npg], [i, i], color=ACCENT if me_ else FAINT, lw=2.2 if me_ else 1.6, zorder=1)
         ax.scatter(r.npg, i, s=110 if me_ else 60, color=ACCENT if me_ else INK, zorder=2)
-        ax.text(r.npg + 1.2, i, f"{r.npg}", va="center", family=MONO, fontsize=9, color=ACCENT if me_ else INK)
+        ax.text(r.npg + 1.2, i, f"{r.npg}", va="center", family=MONO, fontsize=9, color=ACCENT_INK if me_ else INK)
         ax.text(r.npg + 4.2, i, f"in {r.minutes:,} min", va="center", family=MONO, fontsize=7.6, color=MUTED)
     ax.set_yticks(range(len(c))); ax.set_yticklabels(c.name, fontsize=10)
     for l in ax.get_yticklabels():
-        if l.get_text() == ILKAY: l.set_color(ACCENT)
+        if l.get_text() == ILKAY: l.set_color(ACCENT_INK)
     ax.set_xticks([]); ax.spines["bottom"].set_visible(False); ax.set_xlim(0, c.npg.max() * 1.35)
     head(fig, "In context", "Only De Bruyne scored more from City's midfield",
          "Non-penalty Premier League goals for Manchester City, 2016/17 to 2022/23; players listed as midfielders, 3,000+ minutes")
@@ -201,7 +202,7 @@ def constant():
     ax.plot(xs, pa, color=INK, lw=1.8, marker="o", ms=6, label="Pass accuracy", zorder=3)
     ax.plot(xs, oh, color=ACCENT, lw=1.8, marker="s", ms=6, label="Completed passes in the opposition half, per 90", zorder=3)
     for i in xs:   # the better-ranked line gets its label above, the other below, so they never collide
-        above, below = ((oh[i], ACCENT), (pa[i], INK)) if oh[i] <= pa[i] else ((pa[i], INK), (oh[i], ACCENT))
+        above, below = ((oh[i], ACCENT_INK), (pa[i], INK)) if oh[i] <= pa[i] else ((pa[i], INK), (oh[i], ACCENT_INK))
         ax.text(i, above[0] - 0.9, f"{above[0]}", ha="center", va="bottom", family=MONO, fontsize=8.2, color=above[1])
         ax.text(i, below[0] + 1.0, f"{below[0]}", ha="center", va="top", family=MONO, fontsize=8.2, color=below[1])
     ax.set_ylim(14, -2.2); ax.set_yticks([1, 5, 10]); ax.set_ylabel("Rank (1 = best)", fontsize=9.4)

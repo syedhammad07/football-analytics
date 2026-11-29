@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-29T15:40:25.161690</dc:date>
+    <dc:date>2026-11-29T15:44:41.561950</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -43,7 +43,7 @@ z
      <g id="line2d_1">
       <path d="M 102.96 188.6693 
 L 660.96 188.6693 
-" clip-path="url(#pe9efd70747)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p1972d9c828)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_2"/>
      <g id="text_1">
@@ -136,7 +136,7 @@ z
      <g id="line2d_3">
       <path d="M 102.96 140.6213 
 L 660.96 140.6213 
-" clip-path="url(#pe9efd70747)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p1972d9c828)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4"/>
      <g id="text_2">
@@ -185,7 +185,7 @@ z
      <g id="line2d_5">
       <path d="M 102.96 92.5733 
 L 660.96 92.5733 
-" clip-path="url(#pe9efd70747)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#p1972d9c828)" style="fill: none; stroke: #dcd3c1; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6"/>
      <g id="text_3">
@@ -343,7 +343,7 @@ L 158.153478 236.7173
 L 158.153478 202.651268 
 L 120.54913 202.651268 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #1f2230"/>
+" clip-path="url(#p1972d9c828)" style="fill: #1f2230"/>
    </g>
    <g id="patch_4">
     <path d="M 181.201304 236.7173 
@@ -351,7 +351,7 @@ L 218.805652 236.7173
 L 218.805652 164.16482 
 L 181.201304 164.16482 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #1f2230"/>
+" clip-path="url(#p1972d9c828)" style="fill: #1f2230"/>
    </g>
    <g id="patch_5">
     <path d="M 241.853478 236.7173 
@@ -359,7 +359,7 @@ L 279.457826 236.7173
 L 279.457826 134.13482 
 L 241.853478 134.13482 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #1f2230"/>
+" clip-path="url(#p1972d9c828)" style="fill: #1f2230"/>
    </g>
    <g id="patch_6">
     <path d="M 302.505652 236.7173 
@@ -367,7 +367,7 @@ L 340.11 236.7173
 L 340.11 139.804484 
 L 302.505652 139.804484 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #1f2230"/>
+" clip-path="url(#p1972d9c828)" style="fill: #1f2230"/>
    </g>
    <g id="patch_7">
     <path d="M 363.157826 236.7173 
@@ -375,7 +375,7 @@ L 400.762174 236.7173
 L 400.762174 139.17986 
 L 363.157826 139.17986 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #c8553d"/>
+" clip-path="url(#p1972d9c828)" style="fill: #6cabdd"/>
    </g>
    <g id="patch_8">
     <path d="M 423.81 236.7173 
@@ -383,7 +383,7 @@ L 461.414348 236.7173
 L 461.414348 147.540212 
 L 423.81 147.540212 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #c8553d"/>
+" clip-path="url(#p1972d9c828)" style="fill: #6cabdd"/>
    </g>
    <g id="patch_9">
     <path d="M 484.462174 236.7173 
@@ -391,7 +391,7 @@ L 522.066522 236.7173
 L 522.066522 123.468164 
 L 484.462174 123.468164 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #c8553d"/>
+" clip-path="url(#p1972d9c828)" style="fill: #6cabdd"/>
    </g>
    <g id="patch_10">
     <path d="M 605.766522 236.7173 
@@ -399,12 +399,12 @@ L 643.37087 236.7173
 L 643.37087 129.714404 
 L 605.766522 129.714404 
 z
-" clip-path="url(#pe9efd70747)" style="fill: #1f2230"/>
+" clip-path="url(#p1972d9c828)" style="fill: #1f2230"/>
    </g>
    <g id="line2d_7">
     <path d="M 102.96 236.7173 
 L 660.96 236.7173 
-" clip-path="url(#pe9efd70747)" style="fill: none; stroke: #1f2230; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p1972d9c828)" style="fill: none; stroke: #1f2230; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="patch_11">
     <path d="M 102.96 236.7173 
@@ -1172,7 +1172,7 @@ z
    </g>
    <g id="text_10">
     <!-- PL·LC -->
-    <g style="fill: #c8553d" transform="translate(188.903478 148.30898) scale(0.074 -0.074)">
+    <g style="fill: #2f7fbf" transform="translate(188.903478 148.30898) scale(0.074 -0.074)">
      <defs>
       <path id="IBMPlexMono-SemiBold-2d" d="M 512 0 
 L 512 4467 
@@ -1488,7 +1488,7 @@ z
    </g>
    <g id="text_14">
     <!-- PL·FA·LC -->
-    <g style="fill: #c8553d" transform="translate(242.895652 118.27898) scale(0.074 -0.074)">
+    <g style="fill: #2f7fbf" transform="translate(242.895652 118.27898) scale(0.074 -0.074)">
      <defs>
       <path id="IBMPlexMono-SemiBold-23" d="M 531 0 
 L 531 4467 
@@ -1805,7 +1805,7 @@ z
    </g>
    <g id="text_22">
     <!-- PL·LC -->
-    <g style="fill: #c8553d" transform="translate(370.86 123.32402) scale(0.074 -0.074)">
+    <g style="fill: #2f7fbf" transform="translate(370.86 123.32402) scale(0.074 -0.074)">
      <use xlink:href="#IBMPlexMono-SemiBold-2d"/>
      <use xlink:href="#IBMPlexMono-SemiBold-29" transform="translate(60 0)"/>
      <use xlink:href="#IBMPlexMono-SemiBold-8a" transform="translate(120 0)"/>
@@ -1914,7 +1914,7 @@ z
    </g>
    <g id="text_26">
     <!-- PL -->
-    <g style="fill: #c8553d" transform="translate(438.172174 131.684372) scale(0.074 -0.074)">
+    <g style="fill: #2f7fbf" transform="translate(438.172174 131.684372) scale(0.074 -0.074)">
      <use xlink:href="#IBMPlexMono-SemiBold-2d"/>
      <use xlink:href="#IBMPlexMono-SemiBold-29" transform="translate(60 0)"/>
     </g>
@@ -2003,7 +2003,7 @@ z
    </g>
    <g id="text_30">
     <!-- PL·FA·UCL -->
-    <g style="fill: #c8553d" transform="translate(483.284348 107.612324) scale(0.074 -0.074)">
+    <g style="fill: #2f7fbf" transform="translate(483.284348 107.612324) scale(0.074 -0.074)">
      <defs>
       <path id="IBMPlexMono-SemiBold-32" d="M 1235 4467 
 L 1235 1683 
@@ -2176,7 +2176,7 @@ z
   </g>
   <g id="text_35">
    <!-- EIGHT SEASONS, EIGHT ROLES -->
-   <g style="fill: #c8553d" transform="translate(12.96 21.6725) scale(0.085 -0.085)">
+   <g style="fill: #2f7fbf" transform="translate(12.96 21.6725) scale(0.085 -0.085)">
     <defs>
      <path id="IBMPlexMono-Medium-22" d="M 550 0 
 L 550 4467 
@@ -3024,7 +3024,7 @@ z
    </g>
   </g>
   <g id="text_37">
-   <!-- Premier League minutes, goals (g) and assists (a). Above: trophies won (PL = league). Terracotta = his scoring peak  ·  Data: Premier League official stats (Opta), premierleague.com -->
+   <!-- Premier League minutes, goals (g) and assists (a). Above: trophies won (PL = league). Sky blue = his scoring peak  ·  Data: Premier League official stats (Opta), premierleague.com -->
    <g style="fill: #8c8677" transform="translate(12.96 350.7125) scale(0.082 -0.082)">
     <defs>
      <path id="Spectral-Italic-18" d="M 64 0 
@@ -3232,23 +3232,41 @@ L 2816 1235
 L 2765 941 
 z
 " transform="scale(0.015625)"/>
-     <path id="Spectral-Italic-1c" d="M 851 0 
-L 877 102 
-L 1523 358 
-L 2157 3904 
-L 1165 3904 
-L 582 2931 
-L 480 2931 
-L 704 4224 
-L 4256 4224 
-L 4026 2931 
-L 3923 2931 
-L 3680 3904 
-L 2707 3904 
-L 2074 358 
-L 2637 102 
-L 2618 0 
-L 851 0 
+     <path id="Spectral-Italic-1b" d="M 1133 -64 
+Q 762 -64 512 9 
+Q 262 83 0 230 
+L 122 1280 
+L 224 1280 
+L 474 531 
+Q 646 358 822 281 
+Q 998 205 1184 205 
+Q 1638 205 1868 470 
+Q 2099 736 2099 1158 
+Q 2099 1421 1929 1606 
+Q 1760 1792 1318 2035 
+Q 960 2240 793 2470 
+Q 627 2701 627 3014 
+Q 627 3379 825 3667 
+Q 1024 3955 1334 4121 
+Q 1645 4288 1984 4288 
+Q 2266 4288 2493 4217 
+Q 2720 4147 2938 4019 
+L 2822 2995 
+L 2720 2995 
+L 2483 3738 
+Q 2374 3846 2230 3926 
+Q 2086 4006 1862 4006 
+Q 1664 4006 1494 3900 
+Q 1325 3795 1219 3603 
+Q 1114 3411 1114 3149 
+Q 1114 2918 1258 2748 
+Q 1402 2579 1741 2387 
+Q 2074 2202 2266 2038 
+Q 2458 1875 2544 1692 
+Q 2630 1510 2630 1274 
+Q 2630 877 2419 576 
+Q 2208 275 1865 105 
+Q 1523 -64 1133 -64 
 z
 " transform="scale(0.015625)"/>
      <path id="Spectral-Italic-48a" d="M 755 1370 
@@ -3493,104 +3511,102 @@ z
     <use xlink:href="#Spectral-Italic-48e" transform="translate(3328.96875 0)"/>
     <use xlink:href="#Spectral-Italic-454" transform="translate(3350.96875 0)"/>
     <use xlink:href="#Spectral-Italic-3" transform="translate(3374.875 0)"/>
-    <use xlink:href="#Spectral-Italic-1c" transform="translate(3398.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(3457.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(3501.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(3535.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(3568.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-136" transform="translate(3618.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-142" transform="translate(3660.875 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(3710.78125 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(3742.1875 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(3773.59375 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(3824.296875 0)"/>
-    <use xlink:href="#Spectral-Italic-552" transform="translate(3848.09375 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(3898.09375 0)"/>
-    <use xlink:href="#Spectral-Italic-13b" transform="translate(3921.890625 0)"/>
-    <use xlink:href="#Spectral-Italic-13c" transform="translate(3973.59375 0)"/>
-    <use xlink:href="#Spectral-Italic-146" transform="translate(4002.390625 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4037.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-146" transform="translate(4061.484375 0)"/>
-    <use xlink:href="#Spectral-Italic-136" transform="translate(4096.78125 0)"/>
-    <use xlink:href="#Spectral-Italic-142" transform="translate(4139.484375 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(4190.390625 0)"/>
-    <use xlink:href="#Spectral-Italic-13c" transform="translate(4224.890625 0)"/>
-    <use xlink:href="#Spectral-Italic-141" transform="translate(4253.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-13a" transform="translate(4305.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4349.890625 0)"/>
-    <use xlink:href="#Spectral-Italic-143" transform="translate(4373.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(4423.484375 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(4467.78125 0)"/>
-    <use xlink:href="#Spectral-Italic-13e" transform="translate(4518.484375 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4565.1875 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4588.984375 0)"/>
-    <use xlink:href="#Spectral-Italic-48a" transform="translate(4612.78125 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4637.78125 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4661.578125 0)"/>
-    <use xlink:href="#Spectral-Italic-c" transform="translate(4685.375 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(4758.578125 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(4809.28125 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(4840.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-453" transform="translate(4891.390625 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(4915.296875 0)"/>
-    <use xlink:href="#Spectral-Italic-18" transform="translate(4939.09375 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(5001.1875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(5033.6875 0)"/>
-    <use xlink:href="#Spectral-Italic-140" transform="translate(5077.984375 0)"/>
-    <use xlink:href="#Spectral-Italic-13c" transform="translate(5155.28125 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(5184.078125 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(5228.375 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(5262.875 0)"/>
-    <use xlink:href="#Spectral-Italic-14" transform="translate(5286.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(5344.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(5388.765625 0)"/>
-    <use xlink:href="#Spectral-Italic-13a" transform="translate(5438.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-148" transform="translate(5482.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(5534.875 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(5579.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-142" transform="translate(5602.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-58d" transform="translate(5652.875 0)"/>
-    <use xlink:href="#Spectral-Italic-136" transform="translate(5745.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-13c" transform="translate(5788.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(5816.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-13f" transform="translate(5867.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(5893.46875 0)"/>
-    <use xlink:href="#Spectral-Italic-146" transform="translate(5917.265625 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(5952.5625 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(5983.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(6034.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-146" transform="translate(6066.078125 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(6101.375 0)"/>
-    <use xlink:href="#Spectral-Italic-48d" transform="translate(6125.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-17" transform="translate(6150.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-143" transform="translate(6226.765625 0)"/>
-    <use xlink:href="#Spectral-Italic-147" transform="translate(6276.5625 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(6307.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-48e" transform="translate(6357.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-451" transform="translate(6379.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-3" transform="translate(6403.578125 0)"/>
-    <use xlink:href="#Spectral-Italic-143" transform="translate(6427.375 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(6478.171875 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(6510.671875 0)"/>
-    <use xlink:href="#Spectral-Italic-140" transform="translate(6554.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-13c" transform="translate(6632.265625 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(6661.0625 0)"/>
-    <use xlink:href="#Spectral-Italic-145" transform="translate(6705.359375 0)"/>
-    <use xlink:href="#Spectral-Italic-13f" transform="translate(6739.859375 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(6765.65625 0)"/>
-    <use xlink:href="#Spectral-Italic-134" transform="translate(6809.953125 0)"/>
-    <use xlink:href="#Spectral-Italic-13a" transform="translate(6859.65625 0)"/>
-    <use xlink:href="#Spectral-Italic-148" transform="translate(6903.859375 0)"/>
-    <use xlink:href="#Spectral-Italic-138" transform="translate(6956.0625 0)"/>
-    <use xlink:href="#Spectral-Italic-454" transform="translate(6999.359375 0)"/>
-    <use xlink:href="#Spectral-Italic-136" transform="translate(7019.265625 0)"/>
-    <use xlink:href="#Spectral-Italic-142" transform="translate(7061.96875 0)"/>
-    <use xlink:href="#Spectral-Italic-140" transform="translate(7112.875 0)"/>
+    <use xlink:href="#Spectral-Italic-1b" transform="translate(3398.671875 0)"/>
+    <use xlink:href="#Spectral-Italic-13e" transform="translate(3447.578125 0)"/>
+    <use xlink:href="#Spectral-Italic-14c" transform="translate(3494.28125 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(3538.984375 0)"/>
+    <use xlink:href="#Spectral-Italic-135" transform="translate(3562.78125 0)"/>
+    <use xlink:href="#Spectral-Italic-13f" transform="translate(3612.078125 0)"/>
+    <use xlink:href="#Spectral-Italic-148" transform="translate(3637.875 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(3690.078125 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(3734.375 0)"/>
+    <use xlink:href="#Spectral-Italic-552" transform="translate(3758.171875 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(3808.171875 0)"/>
+    <use xlink:href="#Spectral-Italic-13b" transform="translate(3831.96875 0)"/>
+    <use xlink:href="#Spectral-Italic-13c" transform="translate(3883.671875 0)"/>
+    <use xlink:href="#Spectral-Italic-146" transform="translate(3912.46875 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(3947.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-146" transform="translate(3971.5625 0)"/>
+    <use xlink:href="#Spectral-Italic-136" transform="translate(4006.859375 0)"/>
+    <use xlink:href="#Spectral-Italic-142" transform="translate(4049.5625 0)"/>
+    <use xlink:href="#Spectral-Italic-145" transform="translate(4100.46875 0)"/>
+    <use xlink:href="#Spectral-Italic-13c" transform="translate(4134.96875 0)"/>
+    <use xlink:href="#Spectral-Italic-141" transform="translate(4163.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-13a" transform="translate(4215.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4259.96875 0)"/>
+    <use xlink:href="#Spectral-Italic-143" transform="translate(4283.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(4333.5625 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(4377.859375 0)"/>
+    <use xlink:href="#Spectral-Italic-13e" transform="translate(4428.5625 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4475.265625 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4499.0625 0)"/>
+    <use xlink:href="#Spectral-Italic-48a" transform="translate(4522.859375 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4547.859375 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4571.65625 0)"/>
+    <use xlink:href="#Spectral-Italic-c" transform="translate(4595.453125 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(4668.65625 0)"/>
+    <use xlink:href="#Spectral-Italic-147" transform="translate(4719.359375 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(4750.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-453" transform="translate(4801.46875 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(4825.375 0)"/>
+    <use xlink:href="#Spectral-Italic-18" transform="translate(4849.171875 0)"/>
+    <use xlink:href="#Spectral-Italic-145" transform="translate(4911.265625 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(4943.765625 0)"/>
+    <use xlink:href="#Spectral-Italic-140" transform="translate(4988.0625 0)"/>
+    <use xlink:href="#Spectral-Italic-13c" transform="translate(5065.359375 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(5094.15625 0)"/>
+    <use xlink:href="#Spectral-Italic-145" transform="translate(5138.453125 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(5172.953125 0)"/>
+    <use xlink:href="#Spectral-Italic-14" transform="translate(5196.75 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(5254.546875 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(5298.84375 0)"/>
+    <use xlink:href="#Spectral-Italic-13a" transform="translate(5348.546875 0)"/>
+    <use xlink:href="#Spectral-Italic-148" transform="translate(5392.75 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(5444.953125 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(5489.25 0)"/>
+    <use xlink:href="#Spectral-Italic-142" transform="translate(5513.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-58d" transform="translate(5562.953125 0)"/>
+    <use xlink:href="#Spectral-Italic-136" transform="translate(5655.546875 0)"/>
+    <use xlink:href="#Spectral-Italic-13c" transform="translate(5698.25 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(5727.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-13f" transform="translate(5777.75 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(5803.546875 0)"/>
+    <use xlink:href="#Spectral-Italic-146" transform="translate(5827.34375 0)"/>
+    <use xlink:href="#Spectral-Italic-147" transform="translate(5862.640625 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(5894.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-147" transform="translate(5944.75 0)"/>
+    <use xlink:href="#Spectral-Italic-146" transform="translate(5976.15625 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(6011.453125 0)"/>
+    <use xlink:href="#Spectral-Italic-48d" transform="translate(6035.25 0)"/>
+    <use xlink:href="#Spectral-Italic-17" transform="translate(6060.25 0)"/>
+    <use xlink:href="#Spectral-Italic-143" transform="translate(6136.84375 0)"/>
+    <use xlink:href="#Spectral-Italic-147" transform="translate(6186.640625 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(6218.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-48e" transform="translate(6267.75 0)"/>
+    <use xlink:href="#Spectral-Italic-451" transform="translate(6289.75 0)"/>
+    <use xlink:href="#Spectral-Italic-3" transform="translate(6313.65625 0)"/>
+    <use xlink:href="#Spectral-Italic-143" transform="translate(6337.453125 0)"/>
+    <use xlink:href="#Spectral-Italic-145" transform="translate(6388.25 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(6420.75 0)"/>
+    <use xlink:href="#Spectral-Italic-140" transform="translate(6465.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-13c" transform="translate(6542.34375 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(6571.140625 0)"/>
+    <use xlink:href="#Spectral-Italic-145" transform="translate(6615.4375 0)"/>
+    <use xlink:href="#Spectral-Italic-13f" transform="translate(6649.9375 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(6675.734375 0)"/>
+    <use xlink:href="#Spectral-Italic-134" transform="translate(6720.03125 0)"/>
+    <use xlink:href="#Spectral-Italic-13a" transform="translate(6769.734375 0)"/>
+    <use xlink:href="#Spectral-Italic-148" transform="translate(6813.9375 0)"/>
+    <use xlink:href="#Spectral-Italic-138" transform="translate(6866.140625 0)"/>
+    <use xlink:href="#Spectral-Italic-454" transform="translate(6909.4375 0)"/>
+    <use xlink:href="#Spectral-Italic-136" transform="translate(6929.34375 0)"/>
+    <use xlink:href="#Spectral-Italic-142" transform="translate(6972.046875 0)"/>
+    <use xlink:href="#Spectral-Italic-140" transform="translate(7022.953125 0)"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pe9efd70747">
+  <clipPath id="p1972d9c828">
    <rect x="102.96" y="87.7685" width="558" height="216.216"/>
   </clipPath>
  </defs>
