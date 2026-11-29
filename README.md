@@ -33,6 +33,7 @@ Projects are grouped by competition. Each project has its own folder with an art
 | 🩵 [**Yaya Touré: Was He Under-Rated?**](Players/Yaya-Toure-Man-City/) | Was Yaya Touré under-rated, and who really was? | 1,629 midfielder-seasons · under-rated model · 11 charts · [report](Players/Yaya-Toure-Man-City/docs/ARTICLE.md) |
 | 🪄 [**David Silva: The Most Under-Rated Great?**](Players/David-Silva-Man-City/) | Why is the decade's best creator left out of the all-time conversation? | 757 midfielder-seasons · recognition model · sourced player quotes · 9 charts · [report](Players/David-Silva-Man-City/docs/ARTICLE.md) |
 | 🎯 [**Christian Eriksen: The Most Productive Midfielder Nobody Talks About?**](Players/Christian-Eriksen-Spurs/) | More goals + assists than any midfielder of his time, and almost forgotten | xG and xA · shooting and risk · pizza charts · recognition model · sourced quotes · 11 charts · [report](Players/Christian-Eriksen-Spurs/docs/ARTICLE.md) |
+| 📰 [**The Quiet Captain: Ilkay Gündoğan**](Players/Ilkay-Gundogan-Man-City/) | Eight seasons, eight roles: a season-by-season magazine on City's most under-rated captain | magazine layout (HTML/CSS → PDF) · role fingerprint · beeswarm · sourced quotes · 7 charts · [PDF](Players/Ilkay-Gundogan-Man-City/output/The_Quiet_Captain_Gundogan.pdf) |
 
 ### 🛠️ [Projects](Projects/)
 
@@ -94,7 +95,8 @@ football-analytics/
 │   ├── README.md
 │   ├── Yaya-Toure-Man-City/            ← was Yaya Touré under-rated? report + model
 │   ├── David-Silva-Man-City/           ← David Silva: the most under-rated great? report + model
-│   └── Christian-Eriksen-Spurs/        ← Christian Eriksen: the most productive midfielder nobody talks about?
+│   ├── Christian-Eriksen-Spurs/        ← Christian Eriksen: the most productive midfielder nobody talks about?
+│   └── Ilkay-Gundogan-Man-City/        ← The Quiet Captain: Gündoğan season by season (magazine)
 ├── Projects/                          ← interactive pages and tools
 │   ├── Midfield-Matchup/               ← compare any two Premier League midfielders
 │   ├── Scout-Finder/                   ← find a cheaper player with the same numbers

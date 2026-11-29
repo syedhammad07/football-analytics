@@ -1,0 +1,595 @@
+{
+ "seasons": {
+  "2016/17": {
+   "label": "2016/17",
+   "role": "The false start",
+   "appearances": 10,
+   "starts": 9,
+   "timePlayed": 709,
+   "goals": 3,
+   "penaltyGoals": 0,
+   "goalAssists": 1,
+   "expectedGoals": 1.5,
+   "expectedAssists": 1.016,
+   "totalShots": 10,
+   "npg90": 0.381,
+   "box90": 3.173,
+   "cc90": 1.396,
+   "opp90": 39.859,
+   "pass90": 64.104,
+   "pct": 0.919,
+   "def90": 7.236,
+   "rank_npg90": null,
+   "pctl_npg90": null,
+   "rank_box90": null,
+   "pctl_box90": null,
+   "rank_cc90": null,
+   "pctl_cc90": null,
+   "rank_opp90": null,
+   "pctl_opp90": null,
+   "rank_pct": null,
+   "pctl_pct": null,
+   "rank_def90": null,
+   "pctl_def90": null,
+   "rank_pass90": null,
+   "pctl_pass90": null,
+   "rank_loss90": null,
+   "pctl_loss90": null,
+   "rank_sh90": null,
+   "pctl_sh90": null,
+   "n": null,
+   "trophies": []
+  },
+  "2017/18": {
+   "label": "2017/18",
+   "role": "The comeback",
+   "appearances": 30,
+   "starts": 15,
+   "timePlayed": 1510,
+   "goals": 4,
+   "penaltyGoals": 1,
+   "goalAssists": 1,
+   "expectedGoals": 3.047,
+   "expectedAssists": 2.053,
+   "totalShots": 23,
+   "npg90": 0.179,
+   "box90": 3.338,
+   "cc90": 1.132,
+   "opp90": 47.384,
+   "pass90": 83.563,
+   "pct": 0.917,
+   "def90": 8.344,
+   "rank_npg90": 19.0,
+   "pctl_npg90": 80.435,
+   "rank_box90": 16.0,
+   "pctl_box90": 83.696,
+   "rank_cc90": 40.0,
+   "pctl_cc90": 57.609,
+   "rank_opp90": 6.0,
+   "pctl_opp90": 94.565,
+   "rank_pct": 3.0,
+   "pctl_pct": 97.826,
+   "rank_def90": 31.0,
+   "pctl_def90": 67.391,
+   "rank_pass90": 6.0,
+   "pctl_pass90": 94.565,
+   "rank_loss90": 20.0,
+   "pctl_loss90": 79.348,
+   "rank_sh90": 20.0,
+   "pctl_sh90": 79.348,
+   "n": 92.0,
+   "trophies": [
+    "League",
+    "League Cup"
+   ]
+  },
+  "2018/19": {
+   "label": "2018/19",
+   "role": "The stand-in six",
+   "appearances": 31,
+   "starts": 23,
+   "timePlayed": 2135,
+   "goals": 6,
+   "penaltyGoals": 0,
+   "goalAssists": 3,
+   "expectedGoals": 4.059,
+   "expectedAssists": 5.165,
+   "totalShots": 28,
+   "npg90": 0.253,
+   "box90": 2.066,
+   "cc90": 1.686,
+   "opp90": 53.03,
+   "pass90": 84.056,
+   "pct": 0.908,
+   "def90": 7.672,
+   "rank_npg90": 11.0,
+   "pctl_npg90": 88.506,
+   "rank_box90": 34.0,
+   "pctl_box90": 62.069,
+   "rank_cc90": 16.0,
+   "pctl_cc90": 82.759,
+   "rank_opp90": 1.0,
+   "pctl_opp90": 100.0,
+   "rank_pct": 4.0,
+   "pctl_pct": 96.552,
+   "rank_def90": 38.0,
+   "pctl_def90": 57.471,
+   "rank_pass90": 2.0,
+   "pctl_pass90": 98.851,
+   "rank_loss90": 35.0,
+   "pctl_loss90": 60.92,
+   "rank_sh90": 21.0,
+   "pctl_sh90": 77.011,
+   "n": 87.0,
+   "trophies": [
+    "League",
+    "FA Cup",
+    "League Cup"
+   ]
+  },
+  "2019/20": {
+   "label": "2019/20",
+   "role": "The quiet year",
+   "appearances": 31,
+   "starts": 21,
+   "timePlayed": 2017,
+   "goals": 2,
+   "penaltyGoals": 1,
+   "goalAssists": 1,
+   "expectedGoals": 3.963,
+   "expectedAssists": 3.326,
+   "totalShots": 19,
+   "npg90": 0.045,
+   "box90": 1.919,
+   "cc90": 1.428,
+   "opp90": 49.975,
+   "pass90": 87.144,
+   "pct": 0.919,
+   "def90": 7.586,
+   "rank_npg90": 49.0,
+   "pctl_npg90": 42.169,
+   "rank_box90": 32.0,
+   "pctl_box90": 62.651,
+   "rank_cc90": 19.0,
+   "pctl_cc90": 78.313,
+   "rank_opp90": 2.0,
+   "pctl_opp90": 98.795,
+   "rank_pct": 2.0,
+   "pctl_pct": 98.795,
+   "rank_def90": 38.0,
+   "pctl_def90": 55.422,
+   "rank_pass90": 2.0,
+   "pctl_pass90": 98.795,
+   "rank_loss90": 8.0,
+   "pctl_loss90": 91.566,
+   "rank_sh90": 40.0,
+   "pctl_sh90": 53.012,
+   "n": 83.0,
+   "trophies": [
+    "League Cup"
+   ]
+  },
+  "2020/21": {
+   "label": "2020/21",
+   "role": "The goalscorer",
+   "appearances": 28,
+   "starts": 23,
+   "timePlayed": 2030,
+   "goals": 13,
+   "penaltyGoals": 1,
+   "goalAssists": 2,
+   "expectedGoals": 9.005,
+   "expectedAssists": 3.253,
+   "totalShots": 43,
+   "npg90": 0.532,
+   "box90": 3.68,
+   "cc90": 1.773,
+   "opp90": 46.685,
+   "pass90": 75.99,
+   "pct": 0.917,
+   "def90": 6.739,
+   "rank_npg90": 1.0,
+   "pctl_npg90": 100.0,
+   "rank_box90": 13.0,
+   "pctl_box90": 86.207,
+   "rank_cc90": 9.0,
+   "pctl_cc90": 90.805,
+   "rank_opp90": 1.0,
+   "pctl_opp90": 100.0,
+   "rank_pct": 4.0,
+   "pctl_pct": 96.552,
+   "rank_def90": 54.0,
+   "pctl_def90": 39.08,
+   "rank_pass90": 7.0,
+   "pctl_pass90": 93.103,
+   "rank_loss90": 13.0,
+   "pctl_loss90": 86.207,
+   "rank_sh90": 5.0,
+   "pctl_sh90": 95.402,
+   "n": 87.0,
+   "trophies": [
+    "League",
+    "League Cup"
+   ]
+  },
+  "2021/22": {
+   "label": "2021/22",
+   "role": "The finisher",
+   "appearances": 27,
+   "starts": 20,
+   "timePlayed": 1856,
+   "goals": 8,
+   "penaltyGoals": 0,
+   "goalAssists": 4,
+   "expectedGoals": 8.993,
+   "expectedAssists": 4.179,
+   "totalShots": 39,
+   "npg90": 0.388,
+   "box90": 4.316,
+   "cc90": 1.649,
+   "opp90": 37.726,
+   "pass90": 61.536,
+   "pct": 0.912,
+   "def90": 6.061,
+   "rank_npg90": 6.0,
+   "pctl_npg90": 93.902,
+   "rank_box90": 12.0,
+   "pctl_box90": 86.585,
+   "rank_cc90": 13.0,
+   "pctl_cc90": 85.366,
+   "rank_opp90": 4.0,
+   "pctl_opp90": 96.341,
+   "rank_pct": 4.0,
+   "pctl_pct": 96.341,
+   "rank_def90": 57.0,
+   "pctl_def90": 31.707,
+   "rank_pass90": 9.0,
+   "pctl_pass90": 90.244,
+   "rank_loss90": 17.0,
+   "pctl_loss90": 80.488,
+   "rank_sh90": 7.0,
+   "pctl_sh90": 92.683,
+   "n": 82.0,
+   "trophies": [
+    "League"
+   ]
+  },
+  "2022/23": {
+   "label": "2022/23",
+   "role": "The captain",
+   "appearances": 31,
+   "starts": 27,
+   "timePlayed": 2357,
+   "goals": 8,
+   "penaltyGoals": 0,
+   "goalAssists": 4,
+   "expectedGoals": 7.579,
+   "expectedAssists": 4.391,
+   "totalShots": 41,
+   "npg90": 0.305,
+   "box90": 3.475,
+   "cc90": 1.26,
+   "opp90": 32.877,
+   "pass90": 58.804,
+   "pct": 0.882,
+   "def90": 6.682,
+   "rank_npg90": 9.0,
+   "pctl_npg90": 90.805,
+   "rank_box90": 22.0,
+   "pctl_box90": 75.862,
+   "rank_cc90": 31.0,
+   "pctl_cc90": 65.517,
+   "rank_opp90": 7.0,
+   "pctl_opp90": 93.103,
+   "rank_pct": 8.0,
+   "pctl_pct": 91.954,
+   "rank_def90": 43.0,
+   "pctl_def90": 51.724,
+   "rank_pass90": 15.0,
+   "pctl_pass90": 83.908,
+   "rank_loss90": 25.0,
+   "pctl_loss90": 72.414,
+   "rank_sh90": 19.0,
+   "pctl_sh90": 79.31,
+   "n": 87.0,
+   "trophies": [
+    "League",
+    "FA Cup",
+    "Champions League"
+   ]
+  },
+  "2024/25": {
+   "label": "2024/25",
+   "role": "The return",
+   "appearances": 33,
+   "starts": 25,
+   "timePlayed": 2227,
+   "goals": 1,
+   "penaltyGoals": 0,
+   "goalAssists": 6,
+   "expectedGoals": 3.234,
+   "expectedAssists": 4.437,
+   "totalShots": 19,
+   "npg90": 0.04,
+   "box90": 2.91,
+   "cc90": 1.536,
+   "opp90": 38.19,
+   "pass90": 66.035,
+   "pct": 0.924,
+   "def90": 5.213,
+   "rank_npg90": 61.0,
+   "pctl_npg90": 27.711,
+   "rank_box90": 25.0,
+   "pctl_box90": 71.084,
+   "rank_cc90": 20.0,
+   "pctl_cc90": 77.108,
+   "rank_opp90": 2.0,
+   "pctl_opp90": 98.795,
+   "rank_pct": 4.0,
+   "pctl_pct": 96.386,
+   "rank_def90": 52.0,
+   "pctl_def90": 38.554,
+   "rank_pass90": 2.0,
+   "pctl_pass90": 98.795,
+   "rank_loss90": 35.0,
+   "pctl_loss90": 59.036,
+   "rank_sh90": 45.0,
+   "pctl_sh90": 46.988,
+   "n": 83.0,
+   "trophies": []
+  }
+ },
+ "career": {
+  "appearances": 221,
+  "starts": 163,
+  "timePlayed": 14841,
+  "goals": 45,
+  "penaltyGoals": 3,
+  "goalAssists": 22,
+  "totalShots": 222,
+  "xg": 41.4,
+  "xa": 27.8,
+  "league_titles": 5
+ },
+ "six_2018": {
+  "Fernandinho": {
+   "timePlayed": 2381,
+   "pass90": 77.488,
+   "pct": 0.875,
+   "opp90": 41.201,
+   "rec90": 6.123,
+   "int90": 1.55,
+   "loss90": 12.058,
+   "rank_pass90": 6,
+   "rank_pct": 12,
+   "rank_opp90": 5
+  },
+  "Ilkay Gündogan": {
+   "timePlayed": 2135,
+   "pass90": 84.056,
+   "pct": 0.908,
+   "opp90": 53.03,
+   "rec90": 6.492,
+   "int90": 1.18,
+   "loss90": 13.194,
+   "rank_pass90": 2,
+   "rank_pct": 4,
+   "rank_opp90": 1
+  }
+ },
+ "goals_2020": {
+  "n": 87,
+  "top": [
+   {
+    "name": "Ilkay Gündogan",
+    "team": "Man City",
+    "npg": 12,
+    "npg90": 0.532
+   },
+   {
+    "name": "Phil Foden",
+    "team": "Man City",
+    "npg": 9,
+    "npg90": 0.502
+   },
+   {
+    "name": "Harvey Barnes",
+    "team": "Leicester",
+    "npg": 9,
+    "npg90": 0.416
+   },
+   {
+    "name": "James Maddison",
+    "team": "Leicester",
+    "npg": 8,
+    "npg90": 0.342
+   },
+   {
+    "name": "Anwar El Ghazi",
+    "team": "A Villa",
+    "npg": 6,
+    "npg90": 0.335
+   },
+   {
+    "name": "James Rodríguez",
+    "team": "Everton",
+    "npg": 6,
+    "npg90": 0.304
+   }
+  ]
+ },
+ "city_midfield_goals": [
+  {
+   "name": "Kevin De Bruyne",
+   "npg": 53,
+   "minutes": 16340,
+   "assists": 92
+  },
+  {
+   "name": "Ilkay Gündogan",
+   "npg": 41,
+   "minutes": 12614,
+   "assists": 16
+  },
+  {
+   "name": "Phil Foden",
+   "npg": 35,
+   "minutes": 6855,
+   "assists": 18
+  },
+  {
+   "name": "Bernardo Silva",
+   "npg": 33,
+   "minutes": 13535,
+   "assists": 33
+  },
+  {
+   "name": "David Silva",
+   "npg": 25,
+   "minutes": 9442,
+   "assists": 36
+  },
+  {
+   "name": "Fernandinho",
+   "npg": 10,
+   "minutes": 12561,
+   "assists": 11
+  },
+  {
+   "name": "Rodri",
+   "npg": 9,
+   "minutes": 5807,
+   "assists": 8
+  },
+  {
+   "name": "Jack Grealish",
+   "npg": 8,
+   "minutes": 3980,
+   "assists": 10
+  },
+  {
+   "name": "Rodrigo",
+   "npg": 4,
+   "minutes": 5233,
+   "assists": 4
+  }
+ ],
+ "pass_accuracy_rank": {
+  "2017/18": [
+   3,
+   92
+  ],
+  "2018/19": [
+   4,
+   87
+  ],
+  "2019/20": [
+   2,
+   83
+  ],
+  "2021/22": [
+   4,
+   82
+  ],
+  "2022/23": [
+   8,
+   87
+  ],
+  "2024/25": [
+   4,
+   83
+  ],
+  "2020/21": [
+   4,
+   87
+  ]
+ },
+ "opp_half_rank": {
+  "2017/18": [
+   6,
+   92
+  ],
+  "2018/19": [
+   1,
+   87
+  ],
+  "2019/20": [
+   2,
+   83
+  ],
+  "2021/22": [
+   4,
+   82
+  ],
+  "2022/23": [
+   7,
+   87
+  ],
+  "2024/25": [
+   2,
+   83
+  ],
+  "2020/21": [
+   1,
+   87
+  ]
+ },
+ "fingerprint": {
+  "2017/18": {
+   "npg90": 80.4,
+   "box90": 83.7,
+   "cc90": 57.6,
+   "opp90": 94.6,
+   "pct": 97.8,
+   "def90": 67.4
+  },
+  "2018/19": {
+   "npg90": 88.5,
+   "box90": 62.1,
+   "cc90": 82.8,
+   "opp90": 100.0,
+   "pct": 96.6,
+   "def90": 57.5
+  },
+  "2019/20": {
+   "npg90": 42.2,
+   "box90": 62.7,
+   "cc90": 78.3,
+   "opp90": 98.8,
+   "pct": 98.8,
+   "def90": 55.4
+  },
+  "2021/22": {
+   "npg90": 93.9,
+   "box90": 86.6,
+   "cc90": 85.4,
+   "opp90": 96.3,
+   "pct": 96.3,
+   "def90": 31.7
+  },
+  "2022/23": {
+   "npg90": 90.8,
+   "box90": 75.9,
+   "cc90": 65.5,
+   "opp90": 93.1,
+   "pct": 92.0,
+   "def90": 51.7
+  },
+  "2024/25": {
+   "npg90": 27.7,
+   "box90": 71.1,
+   "cc90": 77.1,
+   "opp90": 98.8,
+   "pct": 96.4,
+   "def90": 38.6
+  },
+  "2020/21": {
+   "npg90": 100.0,
+   "box90": 86.2,
+   "cc90": 90.8,
+   "opp90": 100.0,
+   "pct": 96.6,
+   "def90": 39.1
+  }
+ }
+}
