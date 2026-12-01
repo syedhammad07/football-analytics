@@ -43,6 +43,7 @@ Projects are grouped by competition. Each project has its own folder with an art
 | ⚖️ [**Midfield Matchup (Premier League Edition)**](Projects/Midfield-Matchup/) | Compare two to four Premier League midfielders, by season or whole career, with weekly-updated role leaderboards | 4,530 player-seasons · 1992/93 to now · 24 stats from 2008/09 · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Midfield-Matchup/) |
 | 🔎 [**Scout Finder**](Projects/Scout-Finder/) | Who plays like a star, for less? Search the Premier League or all of Europe's top five leagues, filter by age and price | 2,474 players in five leagues, 2025/26 · Premier League 2026/27 so far · 27 stats · Transfermarkt values · clubs as of summer 2026 · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Scout-Finder/) |
 | 🧬 [**Player Style Finder**](Projects/Player-Style-Finder/) | Find footballers who play alike and see why each match works, with machine learning on StatsBomb event data | 1,350 players incl. 99 goalkeepers · Premier League, La Liga, Serie A, Ligue 1, 2015/16 · 284 past seasons (Barcelona 2004–21, Arsenal, PSG, Leverkusen) · find similar numbers in any Premier League season 2014/15–2026/27 · 42 style stats · 13 roles · team styles · role map · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Player-Style-Finder/) |
+| 🎯 [**Football xG ML Studio**](Projects/Football-xG-ML-Studio/) | Train an Expected Goals (xG) ML model from scratch with spatial freeze-frame features, simulate live shots, and explore all World Cup 2022 players | 1,430 WC 2022 non-penalty shots (64 matches) · 9 features incl. defenders in shot triangle & GK distance · 0.837 ROC-AUC / 0.0694 Brier vs. StatsBomb 0.851 / 0.0672 · calibration curve · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/) |
 
 ## Highlights
 
@@ -101,7 +102,8 @@ football-analytics/
 │   ├── Midfield-Matchup/               ← compare any two Premier League midfielders
 │   ├── Scout-Finder/                   ← find a cheaper player with the same numbers
 │   ├── Transfer-Report-Card/           ← was the signing worth the fee? (page, pipeline, backtest)
-│   └── Player-Style-Finder/            ← players who play alike, with ML on StatsBomb data (site, pipeline, tests)
+│   ├── Player-Style-Finder/            ← players who play alike, with ML on StatsBomb data (site, pipeline, tests)
+│   └── Football-xG-ML-Studio/          ← Expected Goals (xG) ML model, shot simulator & WC 2022 explorer (site, scikit-learn, Streamlit)
 ├── src/football_analytics/            ← shared code
 │   ├── data.py                        ← download StatsBomb open data
 │   ├── clean.py                       ← clean events, compute minutes played
