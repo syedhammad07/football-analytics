@@ -140,9 +140,7 @@ def build_index_html() -> None:
       <div id="source-pill" class="source-pill"></div>
       <input id="frame-slider" type="range" min="0" max="100" value="0" style="width:100%;margin-bottom:10px;" />
       <canvas id="replayCanvas" width="1050" height="680"></canvas>
-      <div class="info-box">
-        <b>How Pitch Control works here:</b> Every square meter of the 105m × 68m pitch is shaded by which side can reach that space first based on live player coordinates (<b>Royal Blue / White = Real Madrid / Home</b>, <b>Crimson = Opponent / Away</b>). Includes <b>Real Madrid's 3 goals from the 2018 UEFA Champions League Final vs Liverpool</b> (StatsBomb Open Data freeze-frames + build-up) alongside <b>5 continuous 25 Hz match goals</b> (Metrica Sports Open Data).
-      </div>
+      <div id="clip-note" class="info-box"></div>
     </div>
   </div>
 
@@ -244,7 +242,7 @@ function tick() {{
   document.getElementById("frame-slider").value = frameIdx;
   drawReplayFrame();
   const spd = +document.getElementById("speed-select").value;
-  timer = setTimeout(tick, Math.round(85 / spd));
+  timer = setTimeout(tick, Math.round(40 / spd));
 }}
 
 function drawReplayFrame() {{
@@ -317,22 +315,39 @@ function drawReplayFrame() {{
     ctx.stroke();
   }}
 
-  // 4. Draw Players (Championship White + Gold for Real Madrid/Home; Crimson + White for Away/Liverpool)
+  // 3b. CR7 Off-the-Ball Movement & Anticipation Trail (glowing royal gold dashed path)
+  ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.0; ctx.setLineDash([7, 5]);
+  ctx.beginPath();
+  let crStarted = false;
+  for (let k = 0; k <= frameIdx; k++) {{
+    const cr = activeClip.frames[k].home.find(p => p[0] === "CR7");
+    if (cr) {{
+      if (!crStarted) {{ ctx.moveTo(mx(cr[1]), my(cr[2])); crStarted = true; }}
+      else ctx.lineTo(mx(cr[1]), my(cr[2]));
+    }}
+  }}
+  ctx.stroke(); ctx.setLineDash([]);
+
+  // 4. Draw Players (Championship White + Gold for Real Madrid; Highlighted Halo on CR7)
   const drawTeam = (players, prevPlayers, fill, stroke, textCol) => {{
     const pmap = Object.fromEntries(prevPlayers.map(p => [p[0], p]));
     for (const p of players) {{
       const px = mx(p[1]), py = my(p[2]);
       const pp = pmap[p[0]];
       if (pp) {{
-        const vx = (p[1] - pp[1]) * 3.8, vy = (p[2] - pp[2]) * 3.8;
-        if (Math.hypot(vx, vy) > 0.4) {{
-          ctx.strokeStyle = stroke; ctx.lineWidth = 2.0;
+        const vx = (p[1] - pp[1]) * 5.0, vy = (p[2] - pp[2]) * 5.0;
+        if (Math.hypot(vx, vy) > 0.3) {{
+          ctx.strokeStyle = p[0] === "CR7" ? "#f5c542" : stroke; ctx.lineWidth = p[0] === "CR7" ? 2.6 : 1.8;
           ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(mx(p[1] + vx), my(p[2] + vy)); ctx.stroke();
         }}
       }}
+      if (p[0] === "CR7") {{
+        ctx.strokeStyle = "rgba(245, 197, 66, 0.85)"; ctx.lineWidth = 2.6;
+        ctx.beginPath(); ctx.arc(px, py, 19, 0, Math.PI * 2); ctx.stroke();
+      }}
       ctx.fillStyle = fill; ctx.strokeStyle = stroke; ctx.lineWidth = 2.2;
-      ctx.beginPath(); ctx.arc(px, py, isRM ? 13 : 11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = textCol; ctx.font = isRM ? "bold 8px Inter, sans-serif" : "bold 9.5px JetBrains Mono, monospace";
+      ctx.beginPath(); ctx.arc(px, py, p[0] === "CR7" ? 14 : 12.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = textCol; ctx.font = "bold 8px Inter, sans-serif";
       ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.fillText(p[0], px, py + 0.5);
     }}
@@ -353,7 +368,9 @@ function drawReplayFrame() {{
   document.getElementById("clock-lbl").textContent =
     `${{mins}}:${{secs}}  |  Pitch Control: ${{hName}} ${{homePct}}% — ${{aName}} ${{100 - homePct}}%`;
   document.getElementById("source-pill").textContent =
-    `Data Source: ${{activeClip.source || "Metrica Sports Open 25 Hz Tracking"}}`;
+    `Data Source: ${{activeClip.source || "StatsBomb Open Data"}}  •  Playback: 25 Hz`;
+  document.getElementById("clip-note").innerHTML =
+    `<b>Off-the-Ball Anticipation Spotlight (Gold Halo &amp; Dashed Trail = CR7):</b> ${{activeClip.note || ""}} <br /><span style="color:#94a3b8;font-size:0.82rem;">Pitch Control shades every square meter by which team reaches it faster (Royal Blue = Real Madrid, Crimson = Juventus).</span>`;
 }}
 
 function initPhysical() {{
