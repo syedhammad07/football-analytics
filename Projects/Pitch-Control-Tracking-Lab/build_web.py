@@ -242,7 +242,7 @@ function tick() {{
   document.getElementById("frame-slider").value = frameIdx;
   drawReplayFrame();
   const spd = +document.getElementById("speed-select").value;
-  timer = setTimeout(tick, Math.round(33 / spd));
+  timer = setTimeout(tick, Math.round(62 / spd));
 }}
 
 function drawReplayFrame() {{
