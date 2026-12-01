@@ -44,8 +44,20 @@ Projects are grouped by competition. Each project has its own folder with an art
 | 🔎 [**Scout Finder**](Projects/Scout-Finder/) | Who plays like a star, for less? Search the Premier League or all of Europe's top five leagues, filter by age and price | 2,474 players in five leagues, 2025/26 · Premier League 2026/27 so far · 27 stats · Transfermarkt values · clubs as of summer 2026 · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Scout-Finder/) |
 | 🧬 [**Player Style Finder**](Projects/Player-Style-Finder/) | Find footballers who play alike and see why each match works, with machine learning on StatsBomb event data | 1,350 players incl. 99 goalkeepers · Premier League, La Liga, Serie A, Ligue 1, 2015/16 · 284 past seasons (Barcelona 2004–21, Arsenal, PSG, Leverkusen) · find similar numbers in any Premier League season 2014/15–2026/27 · 42 style stats · 13 roles · team styles · role map · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Player-Style-Finder/) |
 | 🎯 [**Football xG ML Studio**](Projects/Football-xG-ML-Studio/) | Train an Expected Goals (xG) ML model from scratch with spatial freeze-frame features, simulate live shots, and explore all World Cup 2022 players | 1,430 WC 2022 non-penalty shots (64 matches) · 9 features incl. defenders in shot triangle & GK distance · 0.837 ROC-AUC / 0.0694 Brier vs. StatsBomb 0.851 / 0.0672 · calibration curve · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/) |
+| ⚡ [**25 Hz Tracking: Pitch Control & Sprint Lab**](Projects/Pitch-Control-Tracking-Lab/) | Process 141,156 frames of real 25 Hz optical tracking data into animated Pitch Control goal replays, 90-min sprint load leaderboards, and glitch audits | 94.1 mins at 25 Hz (Metrica Sample Game 2) · 26 players · Home 110.4 km vs Away 104.0 km · 1,171 optical glitches cleaned · 5 live goal replays · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Pitch-Control-Tracking-Lab/) |
 
 ## Highlights
+
+### 25 Hz Football Tracking: Pitch Control & Sprint Load Lab
+
+[![25 Hz Pitch Control goal replay and raw vs Savitzky-Golay speed audit](Projects/Pitch-Control-Tracking-Lab/figures/tracking_highlight.png)](https://syedhammad07.github.io/football-analytics/Projects/Pitch-Control-Tracking-Lab/)
+
+- Processed **141,156 frames (94.1 minutes)** of real **25 Hz optical tracking data** (all 22 players + ball) from Metrica Sports Sample Game 2 into real FIFA pitch meters (`105m × 68m`).
+- Built a signal-cleaning pipeline that detected and removed **1,171 optical tracking teleport spikes (>11.5 m/s)** before applying a **7-frame Savitzky-Golay velocity filter**.
+- Quantified full-match physical output across all **26 players**: Home covered **110.4 km** vs Away **104.0 km**; **Home #5** led total distance (**11.87 km**, **946 m** HSR) and **Home #7** led sprinting (**164 m** >7.0 m/s).
+- Shipped as a 3-tab browser studio with animated **Pitch Control goal replays (all 5 goals)**, a sortable **90-minute sprint leaderboard**, and a **raw vs. filtered speed audit**.
+
+**➡️ [Open the live tool](https://syedhammad07.github.io/football-analytics/Projects/Pitch-Control-Tracking-Lab/)** · [Open the project](Projects/Pitch-Control-Tracking-Lab/) · [Tracking pipeline](Projects/Pitch-Control-Tracking-Lab/analyze_tracking.py)
 
 ### Football Expected Goals (xG) ML Studio
 
@@ -114,7 +126,8 @@ football-analytics/
 │   ├── Scout-Finder/                   ← find a cheaper player with the same numbers
 │   ├── Transfer-Report-Card/           ← was the signing worth the fee? (page, pipeline, backtest)
 │   ├── Player-Style-Finder/            ← players who play alike, with ML on StatsBomb data (site, pipeline, tests)
-│   └── Football-xG-ML-Studio/          ← Expected Goals (xG) ML model, shot simulator & WC 2022 explorer (site, scikit-learn, Streamlit)
+│   ├── Football-xG-ML-Studio/          ← Expected Goals (xG) ML model, shot simulator & WC 2022 explorer (site, scikit-learn, Streamlit)
+│   └── Pitch-Control-Tracking-Lab/     ← 25 Hz optical tracking: Pitch Control goal replays, sprint load & glitch audit (site, SciPy)
 ├── src/football_analytics/            ← shared code
 │   ├── data.py                        ← download StatsBomb open data
 │   ├── clean.py                       ← clean events, compute minutes played
