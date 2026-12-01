@@ -242,70 +242,96 @@ function tick() {{
   document.getElementById("frame-slider").value = frameIdx;
   drawReplayFrame();
   const spd = +document.getElementById("speed-select").value;
-  timer = setTimeout(tick, Math.round(40 / spd));
+  timer = setTimeout(tick, Math.round(33 / spd));
 }}
 
 function drawReplayFrame() {{
   const c = document.getElementById("replayCanvas"), ctx = c.getContext("2d");
-  const W = c.width, H = c.height, pad = 34;
-  const mx = x => pad + (x / 105) * (W - 2 * pad);
-  const my = y => pad + (y / 68) * (H - 2 * pad);
+  const W = c.width, H = c.height, padL = 36, padR = 46, padY = 48;
+  // ZOOMED ATTACKING HALF: x in [52.5 .. 106.5] meters -> 2x clearer player & pocket visibility!
+  const X_MIN = 52.5, X_MAX = 106.5;
+  const mx = x => padL + ((x - X_MIN) / (X_MAX - X_MIN)) * (W - padL - padR);
+  const my = y => padY + (y / 68) * (H - 2 * padY);
 
-  // Deep stadium turf pitch with subtle mowing stripes
+  // Deep stadium turf with mowing stripes
   ctx.fillStyle = "#0c1f1a"; ctx.fillRect(0, 0, W, H);
-  for (let s = 0; s < 10; s++) {{
+  for (let s = 0; s < 6; s++) {{
     if (s % 2 === 0) {{
-      ctx.fillStyle = "rgba(255,255,255,0.022)";
-      ctx.fillRect(mx(s * 10.5), my(0), (W - 2 * pad) / 10, my(68) - my(0));
+      ctx.fillStyle = "rgba(255,255,255,0.025)";
+      const sx0 = X_MIN + s * 9.0;
+      ctx.fillRect(mx(sx0), my(0), mx(sx0 + 9.0) - mx(sx0), my(68) - my(0));
     }}
   }}
 
   const f = activeClip.frames[frameIdx];
   const prev = activeClip.frames[Math.max(0, frameIdx - 1)];
-  const isRM = activeClip.team === "Real Madrid";
 
-  // 1. Live Pitch Control Surface (Royal Blue vs Crimson)
+  // 1. Live Pitch Control Surface across Attacking Half (soft Royal Blue vs Crimson)
   let homeCtrlCells = 0, totalCells = 0;
   if (document.getElementById("chk-pc").checked) {{
-    const nx = 35, ny = 22;
-    const dx = 105 / nx, dy = 68 / ny;
+    const nx = 34, ny = 24;
+    const dx = (105.0 - X_MIN) / nx, dy = 68.0 / ny;
     for (let ix = 0; ix < nx; ix++) {{
-      const gx = (ix + 0.5) * dx;
+      const gx = X_MIN + (ix + 0.5) * dx;
       for (let iy = 0; iy < ny; iy++) {{
         const gy = (iy + 0.5) * dy;
         let minH = 999, minA = 999;
         for (const p of f.home) {{ const d = Math.hypot(gx - p[1], gy - p[2]); if (d < minH) minH = d; }}
         for (const p of f.away) {{ const d = Math.hypot(gx - p[1], gy - p[2]); if (d < minA) minA = d; }}
-        const pHome = 1 / (1 + Math.exp((minH - minA) * 0.45));
+        const pHome = 1 / (1 + Math.exp((minH - minA) * 0.42));
         if (pHome > 0.5) homeCtrlCells++;
         totalCells++;
         if (pHome >= 0.5) {{
-          ctx.fillStyle = `rgba(59, 130, 246, ${{((pHome - 0.5) * 0.62).toFixed(3)}})`;
+          ctx.fillStyle = `rgba(59, 130, 246, ${{((pHome - 0.5) * 0.48).toFixed(3)}})`;
         }} else {{
-          ctx.fillStyle = `rgba(239, 68, 68, ${{((0.5 - pHome) * 0.58).toFixed(3)}})`;
+          ctx.fillStyle = `rgba(239, 68, 68, ${{((0.5 - pHome) * 0.44).toFixed(3)}})`;
         }}
-        ctx.fillRect(mx(gx - dx / 2), my(gy - dy / 2), (W - 2 * pad) / nx + 1, (H - 2 * pad) / ny + 1);
+        ctx.fillRect(mx(gx - dx / 2), my(gy - dy / 2), mx(gx + dx / 2) - mx(gx - dx / 2) + 1, my(gy + dy / 2) - my(gy - dy / 2) + 1);
       }}
     }}
   }}
 
-  // 2. Crisp FIFA Pitch Markings
-  ctx.strokeStyle = "rgba(241, 245, 249, 0.72)"; ctx.lineWidth = 1.6;
-  ctx.strokeRect(mx(0), my(0), mx(105) - mx(0), my(68) - my(0));
-  ctx.beginPath(); ctx.moveTo(mx(52.5), my(0)); ctx.lineTo(mx(52.5), my(68)); ctx.stroke();
-  ctx.beginPath(); ctx.arc(mx(52.5), my(34), (9.15 / 105) * (W - 2 * pad), 0, Math.PI * 2); ctx.stroke();
-  ctx.strokeRect(mx(0), my(13.84), mx(16.5) - mx(0), my(54.16) - my(13.84));
+  // 2. Crisp Zoomed Attacking-Half FIFA Pitch Markings
+  ctx.strokeStyle = "rgba(241, 245, 249, 0.78)"; ctx.lineWidth = 2.0;
+  // Halfway line + touchlines + goal line
+  ctx.strokeRect(mx(52.5), my(0), mx(105) - mx(52.5), my(68) - my(0));
+  // Center circle right arc
+  ctx.beginPath();
+  ctx.arc(mx(52.5), my(34), (9.15 / (X_MAX - X_MIN)) * (W - padL - padR), -Math.PI / 2, Math.PI / 2);
+  ctx.stroke();
+  // Penalty box (88.5..105, 13.84..54.16)
   ctx.strokeRect(mx(88.5), my(13.84), mx(105) - mx(88.5), my(54.16) - my(13.84));
-  ctx.strokeRect(mx(0), my(24.84), mx(5.5) - mx(0), my(43.16) - my(24.84));
+  // 6-yard box (99.5..105, 24.84..43.16)
   ctx.strokeRect(mx(99.5), my(24.84), mx(105) - mx(99.5), my(43.16) - my(24.84));
+  // Penalty spot (94m, 34m)
+  ctx.fillStyle = "#ffffff";
+  ctx.beginPath(); ctx.arc(mx(94.0), my(34.0), 3.5, 0, Math.PI * 2); ctx.fill();
+  // Goal frame (105..106.4, 30.34..37.66)
+  ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.5;
+  ctx.beginPath();
+  ctx.moveTo(mx(105), my(30.34)); ctx.lineTo(mx(106.3), my(30.34));
+  ctx.lineTo(mx(106.3), my(37.66)); ctx.lineTo(mx(105), my(37.66));
+  ctx.stroke();
 
-  // 3. Ball Trail
+  // 2b. Pulsing Target Space Pocket (shows where CR7 anticipates the cutback BEFORE arriving!)
+  if (activeClip.target_pocket) {{
+    const [tx, ty] = activeClip.target_pocket;
+    const pulse = 22 + 5 * Math.sin(frameIdx * 0.28);
+    ctx.strokeStyle = "rgba(245, 197, 66, 0.72)"; ctx.lineWidth = 2.0; ctx.setLineDash([5, 4]);
+    ctx.beginPath(); ctx.arc(mx(tx), my(ty), pulse, 0, Math.PI * 2); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = "rgba(245, 197, 66, 0.12)";
+    ctx.beginPath(); ctx.arc(mx(tx), my(ty), pulse, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#f5c542"; ctx.font = "bold 10px Space Grotesk, sans-serif"; ctx.textAlign = "center";
+    ctx.fillText("TARGET SPACE", mx(tx), my(ty) - pulse - 6);
+  }}
+
+  // 3. Ball Pass/Shot Trail
   if (document.getElementById("chk-trail").checked) {{
-    const t0 = Math.max(0, frameIdx - 18);
-    ctx.strokeStyle = "rgba(245, 197, 66, 0.85)"; ctx.lineWidth = 2.6;
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.85)"; ctx.lineWidth = 2.8;
     ctx.beginPath();
     let started = false;
-    for (let k = t0; k <= frameIdx; k++) {{
+    for (let k = 0; k <= frameIdx; k++) {{
       const b = activeClip.frames[k].ball;
       if (b) {{
         if (!started) {{ ctx.moveTo(mx(b[0]), my(b[1])); started = true; }}
@@ -316,7 +342,7 @@ function drawReplayFrame() {{
   }}
 
   // 3b. CR7 Off-the-Ball Movement & Anticipation Trail (glowing royal gold dashed path)
-  ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.0; ctx.setLineDash([7, 5]);
+  ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.6; ctx.setLineDash([8, 5]);
   ctx.beginPath();
   let crStarted = false;
   for (let k = 0; k <= frameIdx; k++) {{
@@ -328,49 +354,62 @@ function drawReplayFrame() {{
   }}
   ctx.stroke(); ctx.setLineDash([]);
 
-  // 4. Draw Players (Championship White + Gold for Real Madrid; Highlighted Halo on CR7)
-  const drawTeam = (players, prevPlayers, fill, stroke, textCol) => {{
+  // 4. Draw Players with Crisp Labels Underneath (Zero Clutter!)
+  const drawTeam = (players, prevPlayers, fill, stroke, labelCol) => {{
     const pmap = Object.fromEntries(prevPlayers.map(p => [p[0], p]));
     for (const p of players) {{
+      const isCR7 = p[0] === "CR7";
       const px = mx(p[1]), py = my(p[2]);
       const pp = pmap[p[0]];
       if (pp) {{
-        const vx = (p[1] - pp[1]) * 5.0, vy = (p[2] - pp[2]) * 5.0;
-        if (Math.hypot(vx, vy) > 0.3) {{
-          ctx.strokeStyle = p[0] === "CR7" ? "#f5c542" : stroke; ctx.lineWidth = p[0] === "CR7" ? 2.6 : 1.8;
+        const vx = (p[1] - pp[1]) * 6.5, vy = (p[2] - pp[2]) * 6.5;
+        if (Math.hypot(vx, vy) > 0.25) {{
+          ctx.strokeStyle = isCR7 ? "#f5c542" : stroke; ctx.lineWidth = isCR7 ? 3.0 : 1.8;
           ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(mx(p[1] + vx), my(p[2] + vy)); ctx.stroke();
         }}
       }}
-      if (p[0] === "CR7") {{
-        ctx.strokeStyle = "rgba(245, 197, 66, 0.85)"; ctx.lineWidth = 2.6;
+      if (isCR7) {{
+        ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.0;
         ctx.beginPath(); ctx.arc(px, py, 19, 0, Math.PI * 2); ctx.stroke();
       }}
-      ctx.fillStyle = fill; ctx.strokeStyle = stroke; ctx.lineWidth = 2.2;
-      ctx.beginPath(); ctx.arc(px, py, p[0] === "CR7" ? 14 : 12.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = textCol; ctx.font = "bold 8px Inter, sans-serif";
-      ctx.textAlign = "center"; ctx.textBaseline = "middle";
-      ctx.fillText(p[0], px, py + 0.5);
+      ctx.fillStyle = fill; ctx.strokeStyle = isCR7 ? "#f5c542" : stroke; ctx.lineWidth = isCR7 ? 3.0 : 2.0;
+      ctx.beginPath(); ctx.arc(px, py, isCR7 ? 13 : 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+
+      // Readable player name pill below dot
+      ctx.font = isCR7 ? "bold 12px Space Grotesk, sans-serif" : "600 10.5px Inter, sans-serif";
+      ctx.textAlign = "center"; ctx.textBaseline = "top";
+      ctx.fillStyle = isCR7 ? "#f5c542" : labelCol;
+      ctx.fillText(p[0], px, py + (isCR7 ? 16 : 12));
     }}
   }};
-  drawTeam(f.home, prev.home, "#f8fafc", "#f5c542", "#090d16");
-  drawTeam(f.away, prev.away, "#ef4444", "#ffffff", "#ffffff");
+  drawTeam(f.home, prev.home, "#f8fafc", "#3b82f6", "#e2e8f0");
+  drawTeam(f.away, prev.away, "#ef4444", "#ffffff", "#fca5a5");
 
   // 5. Ball
   if (f.ball) {{
-    ctx.fillStyle = "#f5c542"; ctx.strokeStyle = "#090d16"; ctx.lineWidth = 1.8;
+    ctx.fillStyle = "#ffffff"; ctx.strokeStyle = "#090d16"; ctx.lineWidth = 2.0;
     ctx.beginPath(); ctx.arc(mx(f.ball[0]), my(f.ball[1]), 6.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  }}
+
+  // 6. Live Phase Callout Banner at top of pitch
+  if (f.phase) {{
+    ctx.fillStyle = "rgba(9, 13, 22, 0.88)";
+    ctx.fillRect(padL, 8, W - padL - padR, 30);
+    ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 1.2;
+    ctx.strokeRect(padL, 8, W - padL - padR, 30);
+    ctx.fillStyle = "#f5c542"; ctx.font = "bold 13px Space Grotesk, sans-serif";
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillText(f.phase, W / 2, 23);
   }}
 
   const mins = Math.floor(f.t / 60), secs = (f.t % 60).toFixed(1).padStart(4, "0");
   const homePct = totalCells ? Math.round((homeCtrlCells / totalCells) * 100) : 50;
-  const hName = isRM ? "Real Madrid" : "Home";
-  const aName = activeClip.opponent || (isRM ? "Liverpool" : "Away");
   document.getElementById("clock-lbl").textContent =
-    `${{mins}}:${{secs}}  |  Pitch Control: ${{hName}} ${{homePct}}% — ${{aName}} ${{100 - homePct}}%`;
+    `${{mins}}:${{secs}}  |  Attacking Half Control: Real Madrid ${{homePct}}% — Juventus ${{100 - homePct}}%`;
   document.getElementById("source-pill").textContent =
-    `Data Source: ${{activeClip.source || "StatsBomb Open Data"}}  •  Playback: 25 Hz`;
+    `Data Source: ${{activeClip.source || "StatsBomb Open Data"}}  •  30 Hz Zoomed Tactical View`;
   document.getElementById("clip-note").innerHTML =
-    `<b>Off-the-Ball Anticipation Spotlight (Gold Halo &amp; Dashed Trail = CR7):</b> ${{activeClip.note || ""}} <br /><span style="color:#94a3b8;font-size:0.82rem;">Pitch Control shades every square meter by which team reaches it faster (Royal Blue = Real Madrid, Crimson = Juventus).</span>`;
+    `<b>Off-the-Ball Anticipation Breakdown (Gold Halo &amp; Dashed Run = CR7):</b> ${{activeClip.note || ""}}`;
 }}
 
 function initPhysical() {{
