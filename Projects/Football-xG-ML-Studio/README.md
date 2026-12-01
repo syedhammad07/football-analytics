@@ -4,6 +4,8 @@
 
 **[Open the live version](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/)**: simulate any shot on an interactive pitch heatmap, inspect model calibration vs. StatsBomb commercial xG, and search all 1,430 World Cup 2022 non-penalty shots directly in the browser—or run the Python/Streamlit version locally below.
 
+[![Football xG ML Studio: xG heatmap and held-out calibration curve vs StatsBomb](figures/xg_ml_highlight.png)](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/)
+
 Built by **Syed Hammad Ovais** — B.Sc. Computer Science (Data Science), SRH Berlin.
 
 ---

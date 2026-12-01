@@ -47,6 +47,17 @@ Projects are grouped by competition. Each project has its own folder with an art
 
 ## Highlights
 
+### Football Expected Goals (xG) ML Studio
+
+[![xG heatmap and held-out calibration curve vs StatsBomb](Projects/Football-xG-ML-Studio/figures/xg_ml_highlight.png)](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/)
+
+- Trained an Expected Goals (xG) model from scratch on **1,430 non-penalty shots** across all **64 FIFA World Cup 2022 matches**, split by `match_id` so shots from the same game never leak between train and test.
+- Adding **spatial freeze-frame features**—counting defenders inside the shot-to-goal triangle and measuring goalkeeper distance off the line—jumped held-out performance from **0.803 → 0.837 ROC-AUC** and cut Brier Score from **0.0737 → 0.0694**.
+- That puts a 9-feature open-data **Logistic Regression** within **0.014 ROC-AUC** and **0.0022 Brier** of StatsBomb's commercial xG (**0.851 / 0.0672**), while beating Gradient Boosting (**0.0737 Brier**) on calibration.
+- Shipped as an interactive 3-tab web tool: simulate live shots on an **xG heatmap**, inspect **calibration & feature impact**, and search every World Cup 2022 player.
+
+**➡️ [Open the live tool](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/)** · [Open the project](Projects/Football-xG-ML-Studio/) · [Training script](Projects/Football-xG-ML-Studio/train_xg.py)
+
 ### Xabi Alonso's Leverkusen 2023-24
 
 [![Defeats in 10,000 simulated seasons](Managers/Xabi-Alonso-23-24/reports/figures/12_simulated_defeats.png)](Managers/Xabi-Alonso-23-24/)
