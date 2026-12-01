@@ -194,11 +194,10 @@ def build_index_html() -> None:
 const DATA = {data_json};
 const S = DATA.match_summary;
 document.getElementById("banner-sub").innerHTML =
-  `Real Madrid 2018 UCL Final Goal Showcases + Metrica 25 Hz Full-Match Tracking (${{S.frames.toLocaleString()}} frames • ${{S.duration_min}} mins • ${{S.players_tracked}} players • ${{S.goals_captured}} Goal Replays)`;
+  `Cristiano Ronaldo 2017 UCL Final + Real Madrid 2018 UCL Final + Metrica 25 Hz Tracking (${{S.frames.toLocaleString()}} frames • ${{S.duration_min}} mins • ${{S.goals_captured}} Goal Replays)`;
 
-// Default to Gareth Bale's iconic 63' bicycle kick if present, else first clip
-let defaultIdx = DATA.goal_clips.findIndex(c => c.title.includes("Bale (63')"));
-if (defaultIdx < 0) defaultIdx = 0;
+// Default to Cristiano Ronaldo's 2017 UCL Final goal (index 0)
+let defaultIdx = 0;
 let activeClip = DATA.goal_clips[defaultIdx];
 let frameIdx = 0;
 let playing = false;
@@ -350,7 +349,7 @@ function drawReplayFrame() {{
   const mins = Math.floor(f.t / 60), secs = (f.t % 60).toFixed(1).padStart(4, "0");
   const homePct = totalCells ? Math.round((homeCtrlCells / totalCells) * 100) : 50;
   const hName = isRM ? "Real Madrid" : "Home";
-  const aName = isRM ? "Liverpool" : "Away";
+  const aName = activeClip.opponent || (isRM ? "Liverpool" : "Away");
   document.getElementById("clock-lbl").textContent =
     `${{mins}}:${{secs}}  |  Pitch Control: ${{hName}} ${{homePct}}% — ${{aName}} ${{100 - homePct}}%`;
   document.getElementById("source-pill").textContent =
