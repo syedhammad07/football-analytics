@@ -191,7 +191,7 @@ def build_index_html() -> None:
   </div>
 
   <div class="footer">
-    Built by <b>Syed Hammad Ovais</b> · <a href="https://github.com/syedhammad07/football-analytics/tree/main/Projects/Pitch-Control-Tracking-Lab" target="_blank">View Source on GitHub</a> · Data: StatsBomb Open Data (2018 UCL Final) &amp; Metrica Sports Open 25 Hz Tracking
+    Built by <b>Syed Hammad Ovais</b> · <a href="https://github.com/syedhammad07/football-analytics/tree/main/Projects/Pitch-Control-Tracking-Lab" target="_blank">View Source on GitHub</a> · Data: StatsBomb Open Data (2017 UCL Final) &amp; Metrica Sports Open 25 Hz Tracking
   </div>
 </div>
 
@@ -199,7 +199,7 @@ def build_index_html() -> None:
 const DATA = {data_json};
 const S = DATA.match_summary;
 document.getElementById("banner-sub").innerHTML =
-  `Cristiano Ronaldo 2017 UCL Final + Real Madrid 2018 UCL Final + Metrica 25 Hz Tracking (${{S.frames.toLocaleString()}} frames • ${{S.duration_min}} mins • ${{S.goals_captured}} Goal Replays)`;
+  `Cristiano Ronaldo 2017 UCL Final Tactical Analysis (Real Madrid vs Juventus) + Metrica 25 Hz Full-Match Tracking (${{S.frames.toLocaleString()}} frames • ${{S.duration_min}} mins)`;
 
 // Default to Cristiano Ronaldo's 2017 UCL Final goal (index 0)
 let defaultIdx = 0;
