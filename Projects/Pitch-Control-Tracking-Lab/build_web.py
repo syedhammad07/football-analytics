@@ -96,7 +96,12 @@ def build_index_html() -> None:
   .kpi .k {{ font-size: 0.78rem; color: var(--muted); }}
   canvas {{ width: 100%; height: auto; border-radius: 12px; display: block; background: #0c1f1a; }}
   .grid-2 {{ display: grid; grid-template-columns: 1fr 1.25fr; gap: 16px; }}
-  @media (max-width: 900px) {{ .grid-2 {{ grid-template-columns: 1fr; }} }}
+  .grid-3 {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }}
+  .kpi-4 {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }}
+  .an-card {{ background: var(--panel2); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: 12px; padding: 13px 15px; }}
+  .an-card h4 {{ font-family: "Space Grotesk", sans-serif; margin: 0 0 6px; font-size: 0.94rem; color: var(--gold); }}
+  .an-card p {{ margin: 0; font-size: 0.85rem; color: #dbeafe; line-height: 1.5; }}
+  @media (max-width: 900px) {{ .grid-2, .grid-3, .kpi-4 {{ grid-template-columns: 1fr; }} }}
   table {{ width: 100%; border-collapse: collapse; font-size: 0.84rem; }}
   th, td {{ padding: 8px; border-bottom: 1px solid var(--border); text-align: left; }}
   th {{ font-family: "Space Grotesk", sans-serif; color: var(--gold); position: sticky; top: 0; background: var(--panel2); }}
@@ -141,6 +146,8 @@ def build_index_html() -> None:
       <input id="frame-slider" type="range" min="0" max="100" value="0" style="width:100%;margin-bottom:10px;" />
       <canvas id="replayCanvas" width="1050" height="680"></canvas>
       <div id="clip-note" class="info-box"></div>
+      <div id="clip-kpis" class="kpi-4"></div>
+      <div id="clip-cards" class="grid-3"></div>
     </div>
   </div>
 
@@ -385,6 +392,31 @@ function drawReplayFrame() {{
   drawTeam(f.home, prev.home, "#f8fafc", "#3b82f6", "#e2e8f0");
   drawTeam(f.away, prev.away, "#ef4444", "#ffffff", "#fca5a5");
 
+  // 4b. Live Nearest-Defender Separation Ruler (shows how CR7 loses his man in real meters!)
+  const cr7Now = f.home.find(p => p[0] === "CR7");
+  if (cr7Now) {{
+    let nearest = null, minD = 999;
+    for (const d of f.away) {{
+      if (d[0] === "Buffon") continue;
+      const dist = Math.hypot(cr7Now[1] - d[1], cr7Now[2] - d[2]);
+      if (dist < minD) {{ minD = dist; nearest = d; }}
+    }}
+    if (nearest) {{
+      ctx.strokeStyle = "#fca5a5"; ctx.lineWidth = 1.8; ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(mx(cr7Now[1]), my(cr7Now[2]));
+      ctx.lineTo(mx(nearest[1]), my(nearest[2]));
+      ctx.stroke(); ctx.setLineDash([]);
+      const midX = (mx(cr7Now[1]) + mx(nearest[1])) / 2;
+      const midY = (my(cr7Now[2]) + my(nearest[2])) / 2 - 8;
+      ctx.fillStyle = "rgba(9,13,22,0.88)";
+      ctx.fillRect(midX - 36, midY - 10, 72, 18);
+      ctx.fillStyle = "#fca5a5"; ctx.font = "bold 10px JetBrains Mono, monospace";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText(`${{minD.toFixed(1)}}m gap`, midX, midY - 1);
+    }}
+  }}
+
   // 5. Ball
   if (f.ball) {{
     ctx.fillStyle = "#ffffff"; ctx.strokeStyle = "#090d16"; ctx.lineWidth = 2.0;
@@ -409,7 +441,16 @@ function drawReplayFrame() {{
   document.getElementById("source-pill").textContent =
     `Data Source: ${{activeClip.source || "StatsBomb Open Data"}}  •  30 Hz Zoomed Tactical View`;
   document.getElementById("clip-note").innerHTML =
-    `<b>Off-the-Ball Anticipation Breakdown (Gold Halo &amp; Dashed Run = CR7):</b> ${{activeClip.note || ""}}`;
+    `<b>Off-the-Ball Anticipation Breakdown (Gold Halo &amp; Dashed Run = CR7 | Red Ruler = Live Separation From Nearest Marker):</b> ${{activeClip.note || ""}}`;
+
+  if (activeClip.analytics) {{
+    document.getElementById("clip-kpis").innerHTML = activeClip.analytics.kpis
+      .map(item => `<div class="kpi"><div class="v">${{item.v}}</div><div class="k">${{item.k}}</div></div>`)
+      .join("");
+    document.getElementById("clip-cards").innerHTML = activeClip.analytics.cards
+      .map(c => `<div class="an-card"><h4>${{c.title}}</h4><p>${{c.body}}</p></div>`)
+      .join("");
+  }}
 }}
 
 function initPhysical() {{
