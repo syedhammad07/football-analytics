@@ -348,15 +348,17 @@ function drawReplayFrame() {{
     ctx.stroke();
   }}
 
-  // 3b. CR7 Off-the-Ball Movement & Anticipation Trail (glowing royal gold dashed path)
+  // 3b. Scorer Off-the-Ball Movement & Anticipation Trail (glowing royal gold dashed path)
+  const scorerTag = activeClip.scorer_tag || "CR7";
+  const gkTag = activeClip.gk_tag || "Buffon";
   ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.6; ctx.setLineDash([8, 5]);
   ctx.beginPath();
-  let crStarted = false;
+  let scStarted = false;
   for (let k = 0; k <= frameIdx; k++) {{
-    const cr = activeClip.frames[k].home.find(p => p[0] === "CR7");
-    if (cr) {{
-      if (!crStarted) {{ ctx.moveTo(mx(cr[1]), my(cr[2])); crStarted = true; }}
-      else ctx.lineTo(mx(cr[1]), my(cr[2]));
+    const sc = activeClip.frames[k].home.find(p => p[0] === scorerTag);
+    if (sc) {{
+      if (!scStarted) {{ ctx.moveTo(mx(sc[1]), my(sc[2])); scStarted = true; }}
+      else ctx.lineTo(mx(sc[1]), my(sc[2]));
     }}
   }}
   ctx.stroke(); ctx.setLineDash([]);
@@ -365,50 +367,51 @@ function drawReplayFrame() {{
   const drawTeam = (players, prevPlayers, fill, stroke, labelCol) => {{
     const pmap = Object.fromEntries(prevPlayers.map(p => [p[0], p]));
     for (const p of players) {{
-      const isCR7 = p[0] === "CR7";
+      const isScorer = p[0] === scorerTag;
       const px = mx(p[1]), py = my(p[2]);
       const pp = pmap[p[0]];
       if (pp) {{
         const vx = (p[1] - pp[1]) * 6.5, vy = (p[2] - pp[2]) * 6.5;
         if (Math.hypot(vx, vy) > 0.25) {{
-          ctx.strokeStyle = isCR7 ? "#f5c542" : stroke; ctx.lineWidth = isCR7 ? 3.0 : 1.8;
+          ctx.strokeStyle = isScorer ? "#f5c542" : stroke; ctx.lineWidth = isScorer ? 3.0 : 1.8;
           ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(mx(p[1] + vx), my(p[2] + vy)); ctx.stroke();
         }}
       }}
-      if (isCR7) {{
+      if (isScorer) {{
         ctx.strokeStyle = "#f5c542"; ctx.lineWidth = 3.0;
         ctx.beginPath(); ctx.arc(px, py, 19, 0, Math.PI * 2); ctx.stroke();
       }}
-      ctx.fillStyle = fill; ctx.strokeStyle = isCR7 ? "#f5c542" : stroke; ctx.lineWidth = isCR7 ? 3.0 : 2.0;
-      ctx.beginPath(); ctx.arc(px, py, isCR7 ? 13 : 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = fill; ctx.strokeStyle = isScorer ? "#f5c542" : stroke; ctx.lineWidth = isScorer ? 3.0 : 2.0;
+      ctx.beginPath(); ctx.arc(px, py, isScorer ? 13 : 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
 
       // Readable player name pill below dot
-      ctx.font = isCR7 ? "bold 12px Space Grotesk, sans-serif" : "600 10.5px Inter, sans-serif";
+      ctx.font = isScorer ? "bold 12px Space Grotesk, sans-serif" : "600 10.5px Inter, sans-serif";
       ctx.textAlign = "center"; ctx.textBaseline = "top";
-      ctx.fillStyle = isCR7 ? "#f5c542" : labelCol;
-      ctx.fillText(p[0], px, py + (isCR7 ? 16 : 12));
+      ctx.fillStyle = isScorer ? "#f5c542" : labelCol;
+      ctx.fillText(p[0], px, py + (isScorer ? 16 : 12));
     }}
   }};
-  drawTeam(f.home, prev.home, "#f8fafc", "#3b82f6", "#e2e8f0");
-  drawTeam(f.away, prev.away, "#ef4444", "#ffffff", "#fca5a5");
+  const attIsRM = activeClip.team === "Real Madrid";
+  drawTeam(f.home, prev.home, attIsRM ? "#f8fafc" : "#1f2937", attIsRM ? "#3b82f6" : "#f8fafc", "#e2e8f0");
+  drawTeam(f.away, prev.away, attIsRM ? "#ef4444" : "#f8fafc", attIsRM ? "#ffffff" : "#3b82f6", attIsRM ? "#fca5a5" : "#93c5fd");
 
-  // 4b. Live Nearest-Defender Separation Ruler (shows how CR7 loses his man in real meters!)
-  const cr7Now = f.home.find(p => p[0] === "CR7");
-  if (cr7Now) {{
+  // 4b. Live Nearest-Defender Separation Ruler (shows live separation in real meters!)
+  const scNow = f.home.find(p => p[0] === scorerTag);
+  if (scNow) {{
     let nearest = null, minD = 999;
     for (const d of f.away) {{
-      if (d[0] === "Buffon") continue;
-      const dist = Math.hypot(cr7Now[1] - d[1], cr7Now[2] - d[2]);
+      if (d[0] === gkTag) continue;
+      const dist = Math.hypot(scNow[1] - d[1], scNow[2] - d[2]);
       if (dist < minD) {{ minD = dist; nearest = d; }}
     }}
     if (nearest) {{
       ctx.strokeStyle = "#fca5a5"; ctx.lineWidth = 1.8; ctx.setLineDash([4, 4]);
       ctx.beginPath();
-      ctx.moveTo(mx(cr7Now[1]), my(cr7Now[2]));
+      ctx.moveTo(mx(scNow[1]), my(scNow[2]));
       ctx.lineTo(mx(nearest[1]), my(nearest[2]));
       ctx.stroke(); ctx.setLineDash([]);
-      const midX = (mx(cr7Now[1]) + mx(nearest[1])) / 2;
-      const midY = (my(cr7Now[2]) + my(nearest[2])) / 2 - 8;
+      const midX = (mx(scNow[1]) + mx(nearest[1])) / 2;
+      const midY = (my(scNow[2]) + my(nearest[2])) / 2 - 8;
       ctx.fillStyle = "rgba(9,13,22,0.88)";
       ctx.fillRect(midX - 36, midY - 10, 72, 18);
       ctx.fillStyle = "#fca5a5"; ctx.font = "bold 10px JetBrains Mono, monospace";
@@ -437,11 +440,11 @@ function drawReplayFrame() {{
   const mins = Math.floor(f.t / 60), secs = (f.t % 60).toFixed(1).padStart(4, "0");
   const homePct = totalCells ? Math.round((homeCtrlCells / totalCells) * 100) : 50;
   document.getElementById("clock-lbl").textContent =
-    `${{mins}}:${{secs}}  |  Attacking Half Control: Real Madrid ${{homePct}}% — Juventus ${{100 - homePct}}%`;
+    `${{mins}}:${{secs}}  |  Attacking Half Control: ${{activeClip.team}} ${{homePct}}% — ${{activeClip.opponent}} ${{100 - homePct}}%`;
   document.getElementById("source-pill").textContent =
     `Data Source: ${{activeClip.source || "StatsBomb Open Data"}}  •  30 Hz Zoomed Tactical View`;
   document.getElementById("clip-note").innerHTML =
-    `<b>Off-the-Ball Anticipation Breakdown (Gold Halo &amp; Dashed Run = CR7 | Red Ruler = Live Separation From Nearest Marker):</b> ${{activeClip.note || ""}}`;
+    `<b>Tactical Breakdown (Gold Halo &amp; Dashed Run = ${{scorerTag}} | Red Ruler = Live Separation From Nearest Marker):</b> ${{activeClip.note || ""}}`;
 
   if (activeClip.analytics) {{
     document.getElementById("clip-kpis").innerHTML = activeClip.analytics.kpis
