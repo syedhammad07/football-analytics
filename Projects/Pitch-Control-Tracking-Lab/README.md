@@ -25,9 +25,9 @@ Built by **Syed Hammad Ovais** — B.Sc. Computer Science (Data Science), SRH Be
 ---
 
 ## What It Does (3 Interactive Browser Tabs)
-1. **🎬 25 Hz Goal Replay & Pitch Control:** Play, pause, adjust speed (0.5x–1.5x), or scrub frame-by-frame across all 5 goals. Displays all 22 players with live velocity vectors, ball trajectory trail, and a real-time **Pitch Control space-ownership surface** (Cyan = Home, Coral = Away).
-2. **⚡ 90-Min Physical & Sprint Load Lab:** Compare all 26 players across **Total Distance (km)**, **High-Speed Running (5.5–7.0 m/s)**, **Sprinting (>7.0 m/s)**, **Peak Speed (km/h)**, and **High-Intensity Accelerations / Decelerations (> ±3.0 m/s²)**.
-3. **🧹 Tracking Data Quality Audit:** Visualizes a real 20-second sprint burst comparing noisy raw frame-to-frame speed against **7-frame Savitzky-Golay filtered speed** after clipping optical teleport glitches (>11.5 m/s).
+1. **🎬 2017 UCL Final Goal Replay & Pitch Control (All 5 Goals — Juventus 1–4 Real Madrid):** Zoomed attacking-half 30 Hz replays built from exact chronological StatsBomb pass chains + shot freeze-frames for **Ronaldo (19')**, **Mandžukić (26')**, **Casemiro (60')**, **Ronaldo (63')**, and **Asensio (89')**—complete with live Pitch Control heatmaps, scorer off-the-ball movement trails, a live nearest-defender separation ruler, 4 quantitative KPIs, and a 3-card analytical breakdown per goal.
+2. **⚡ 90-Min Physical & Sprint Load Lab:** Compare all 26 players from Metrica Sports Sample Game 2 (141,156 frames at 25 Hz) across **Total Distance (km)**, **High-Speed Running (5.5–7.0 m/s)**, **Sprinting (>7.0 m/s)**, **Peak Speed (km/h)**, and **High-Intensity Accelerations / Decelerations (> ±3.0 m/s²)**.
+3. **🧹 Tracking Data Quality Audit:** Visualizes a real 20-second sprint burst comparing noisy raw frame-to-frame speed against **7-frame Savitzky-Golay filtered speed** after clipping 1,171 optical teleport glitches (>11.5 m/s).
 
 ---
 
