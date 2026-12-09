@@ -1,40 +1,23 @@
-# PitchScope Frontend (React 19 + TypeScript + Vite + Tailwind CSS v4)
+# PitchScope Frontend
 
-Editorial telemetry frontend with dynamic competition broadcast theming, interactive FIFA-proportioned SVG pitches, and 1-click PNG scouting card exports.
+React 19 + TypeScript + Vite + Tailwind CSS v4 frontend for exploring players, pitches, tactics, and scouting lists.
 
-## Component Structure
+## Main parts
 
-```text
-frontend/src/
-├── api/client.ts                  # Typed REST client
-├── theme/competitionThemes.ts     # 9 competition palettes (EPL Light-White + 8 Dark Broadcast)
-├── types/api.ts                   # Complete API TypeScript contracts
-├── utils/format.ts                # Ordinal & currency formatters
-└── components/
-    ├── BestXIWorkspace.tsx        # Vertical tactical formation pitch (4-3-3 / 4-2-3-1 / 3-4-2-1)
-    ├── CommandPalette.tsx         # ⌘K / '/' instant cross-league player search
-    ├── ComparePanel.tsx           # Up-to-4 player radar & Cosine Similarity lookalikes
-    ├── ContextAdjustedPanel.tsx   # StatsBomb PAdj & Drawing/Leading/Trailing splits
-    ├── ExpectationsPanel.tsx      # Positional percentile radar & sustainability audit
-    ├── FinancialPanel.tsx         # Transfer history & market value curve
-    ├── FormPeakPanel.tsx          # Rolling form trend & career timeline
-    ├── MatchLogTable.tsx          # Match-by-match trajectory & ledger
-    ├── MatchStoryModal.tsx        # Cumulative xG race, dual shotmap & team passing network
-    ├── PassSonarWidget.tsx        # 12-sector Pass Sonar, 5-Lane, 12×8 xT grid & Chance Vectors
-    ├── PitchCanvas.tsx            # Interactive Shotmap, KDE Heatmap & Spatial Event Stream
-    ├── PositionMetricsGrid.tsx    # Adaptive 8-role telemetry grid
-    ├── ReportPanel.tsx            # 7-section scouting report with Markdown export
-    ├── ScatterWorkspace.tsx       # 2D Moneyball scatter quadrants with median crosshairs
-    ├── ScoutingCardModal.tsx      # 1200×675 HTML5 Canvas broadcast PNG card exporter
-    ├── ScoutingWorkspace.tsx      # K-Means archetypes & transfer recommender
-    ├── TeamWorkspace.tsx          # Squad depth matrix & recruitment gap targets
-    └── WatchlistDrawer.tsx        # Persistent SQLite scouting shortlist drawer
-```
+- `src/theme/competitionThemes.ts` — colour palettes for all 18 leagues and tournaments (including the white-and-purple Premier League light theme)
+- `src/components/PitchCanvas.tsx` — interactive `105m × 68m` SVG shotmap, KDE heatmap, and spatial event map
+- `src/components/PassSonarWidget.tsx` — 12-direction Pass Sonar, 5-lane breakdown, `12×8` xT pitch grid, and key-pass/assist arrows
+- `src/components/ContextAdjustedPanel.tsx` — raw vs `PAdj` defending and `Drawing`/`Leading`/`Trailing` splits
+- `src/components/MatchStoryModal.tsx` — match xG race, dual-team shotmap, and team passing networks
+- `src/components/BestXIWorkspace.tsx` — vertical formation pitch (`4-3-3`, `4-2-3-1`, `3-4-2-1`)
+- `src/components/ScoutingWorkspace.tsx` & `ScatterWorkspace.tsx` — K-Means clusters, transfer recommender, and 2D scatter explorer
+- `src/components/TeamWorkspace.tsx` — squad depth matrix and recruitment gaps
+- `src/components/WatchlistDrawer.tsx` & `ScoutingCardModal.tsx` — saved watchlist drawer and `1200×675` PNG scouting card exporter
 
-## Commands
+## Running it
 
 ```bash
 npm install
-npm run dev       # Vite dev server (http://127.0.0.1:5173, proxies /api -> :8000)
-npm run build     # TypeScript check + production code-split bundle
+npm run dev      # http://127.0.0.1:5173 (proxies /api to :8000)
+npm run build
 ```

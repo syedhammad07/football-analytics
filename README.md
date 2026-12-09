@@ -45,19 +45,20 @@ Projects are grouped by competition. Each project has its own folder with an art
 | 🧬 [**Player Style Finder**](Projects/Player-Style-Finder/) | Find footballers who play alike and see why each match works, with machine learning on StatsBomb event data | 1,350 players incl. 99 goalkeepers · Premier League, La Liga, Serie A, Ligue 1, 2015/16 · 284 past seasons (Barcelona 2004–21, Arsenal, PSG, Leverkusen) · find similar numbers in any Premier League season 2014/15–2026/27 · 42 style stats · 13 roles · team styles · role map · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Player-Style-Finder/) |
 | 🎯 [**Football xG ML Studio**](Projects/Football-xG-ML-Studio/) | Train an Expected Goals (xG) ML model from scratch with spatial freeze-frame features, simulate live shots, and explore all World Cup 2022 players | 1,430 WC 2022 non-penalty shots (64 matches) · 9 features incl. defenders in shot triangle & GK distance · 0.837 ROC-AUC / 0.0694 Brier vs. StatsBomb 0.851 / 0.0672 · calibration curve · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Football-xG-ML-Studio/) |
 | ⚡ [**25 Hz Tracking: Pitch Control & Sprint Lab**](Projects/Pitch-Control-Tracking-Lab/) | Synchronized 2017 UCL Final goal replays (all 5 goals, Juventus 1–4 Real Madrid) with live Pitch Control & defender separation, plus 90-min 25 Hz sprint load & glitch audits | All 5 goals of the 2017 UCL Final (Ronaldo ×2, Mandžukić, Casemiro, Asensio) · 141,156 frames at 25 Hz (Metrica Sample Game 2) · 1,171 optical glitches cleaned · [**open the tool**](https://syedhammad07.github.io/football-analytics/Projects/Pitch-Control-Tracking-Lab/) |
-| 🏟️ [**PitchScope — Full-Stack Football Telemetry & Scouting**](Projects/PitchScope/) | Full-stack FastAPI + React 19 scouting & tactical intelligence platform covering all 8 pitch roles with `xT`, `PAdj`, Game-State Splits, Pass Sonar, Match Passing Networks, K-Means archetypes, Best XI, and 18 broadcast competition themes | 5,867 players · 573 matches · 14,767 shots · 206,046 events · 18 leagues & international tournaments (44 editions) · Official EPL White + `#37003c` light mode · [project](Projects/PitchScope/) · [methodology](Projects/PitchScope/METHODOLOGY.md) |
+| 🏟️ [**PitchScope**](Projects/PitchScope/) | Search any player across 18 leagues and tournaments, inspect their shots, passes, xT, PAdj defending and game-state splits, or build a Best XI | 5,867 players · 573 matches · 14,767 shots · 206,046 events · 18 competitions (44 seasons) · adapts colours to each league (incl. white + purple Premier League) · [open project](Projects/PitchScope/) |
 
 ## Highlights
 
-### PitchScope — Full-Stack Football Telemetry, Tactical Analytics & Scouting Platform
+### PitchScope — Player Analytics & Scouting App
 
 [![PitchScope Premier League light mode overview](Projects/PitchScope/docs/screenshots/epl-light-overview.png)](Projects/PitchScope/)
 
-- Full-stack **FastAPI + SQLAlchemy 2.0 + React 19 + TypeScript** scouting platform covering **all 8 canonical positions** (`GK` to `ST`) across **5,867 players**, **573 matches**, **14,767 shots**, and **206,046 verified pitch events** spanning **18 leagues & international tournaments** (44 editions, zero league cups, zero fabricated metrics).
-- Built **Expected Threat (`xT`) `12×8` pitch grids**, **12-sector Pass Sonar**, **5-Lane & Zone 14 footprints**, **Chance & Assist vectors**, **Match Story xG races & team passing networks**, **StatsBomb `PAdj` defensive metrics**, and **Drawing/Leading/Trailing game-state splits**.
-- Includes **K-Means playing-style archetypes**, **Cosine Similarity** lookalikes, a **2D Moneyball Scatter Explorer**, **Best XI (`4-3-3` / `4-2-3-1` / `3-4-2-1`)**, **Team Recruitment Gaps**, persistent SQLite **Watchlist**, **1-click `1200×675` PNG scouting cards**, and **18 adaptive broadcast competition themes** (including an official Premier League White + `#37003c` mode).
+- Most football stats sites stop at goals, assists, and basic tables. I wanted one app where you can search any player — goalkeeper to striker — and see *how* they actually played, using real event coordinates from **573 matches** (**5,867 players**, **14,767 shots**, **206,046 pitch events**) across **18 leagues and international tournaments**.
+- Every position gets its own view: shotmaps and KDE heatmaps for forwards, pass sonars and Expected Threat (`xT`) grids for creators, possession-adjusted (`PAdj`) tackles and pressures for defenders, and save numbers for keepers (with missing stats like true PSxG flagged honestly instead of guessed).
+- Also includes match-level xG races and team passing networks, game-state splits (`Drawing` / `Leading` / `Trailing`), K-Means playing-style groups, a 2D scatter explorer, a Best XI builder, Transfermarkt fee/value lookups, a saved watchlist, and downloadable PNG scouting cards.
+- Switching leagues changes the whole site's colour palette to match that competition — including a white-and-purple Premier League mode inspired by the official PL app.
 
-**➡️ [Open the project](Projects/PitchScope/)** · [Methodology](Projects/PitchScope/METHODOLOGY.md) · [Reproducible seeder](Projects/PitchScope/backend/scripts/seed_database.py)
+**➡️ [Open the project](Projects/PitchScope/)** · [How the metrics work](Projects/PitchScope/METHODOLOGY.md) · [Seed the database](Projects/PitchScope/backend/scripts/seed_database.py)
 
 ### 25 Hz Football Tracking: Pitch Control & Sprint Load Lab
 
@@ -139,7 +140,7 @@ football-analytics/
 │   ├── Player-Style-Finder/            ← players who play alike, with ML on StatsBomb data (site, pipeline, tests)
 │   ├── Football-xG-ML-Studio/          ← Expected Goals (xG) ML model, shot simulator & WC 2022 explorer (site, scikit-learn, Streamlit)
 │   ├── Pitch-Control-Tracking-Lab/     ← 25 Hz optical tracking: Pitch Control goal replays, sprint load & glitch audit (site, SciPy)
-│   └── PitchScope/                     ← Full-stack football telemetry, xT/PAdj/Game States & ML scouting platform (FastAPI, React 19, TypeScript)
+│   └── PitchScope/                     ← player scouting & tactical analytics app (FastAPI, React, TypeScript, StatsBomb + Transfermarkt)
 ├── src/football_analytics/            ← shared code
 │   ├── data.py                        ← download StatsBomb open data
 │   ├── clean.py                       ← clean events, compute minutes played
