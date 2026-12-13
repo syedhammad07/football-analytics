@@ -1,5 +1,7 @@
 # PitchScope
 
+**[Open PitchScope Live](https://pitchscope-app-production.up.railway.app)** — explore player telemetry, shotmaps, Expected Threat, possession-adjusted stats, and scouting tools directly in your browser.
+
 A football player analysis and scouting web app built with FastAPI, SQLite, React, and TypeScript.
 
 The idea was simple: instead of another table of goals and assists, build one place where you can pick any player — goalkeeper to striker — and answer the questions people actually argue about:
